@@ -23,6 +23,7 @@ Use this skill to improve an existing web interface. Inspect the real page, comp
 - Do treat typography and gradients as authored systems: assign type roles, balance headings, give gradients a material or spatial job, and define a separate mobile fallback.
 - Do use modern composition techniques when they fit the product: bento grids, editorial or asymmetric grids, layered depth, oversized type, image-led sections, interactive product previews, scroll-linked reveals or tactile surfaces.
 - Do make every custom component feel authored for the product while keeping shared tokens, interaction rules and accessibility behavior consistent.
+- Do use one page-wide container contract, type system, radius family, border hierarchy and surface ladder; vary composition without changing the underlying grammar.
 - Do add microinteractions to meaningful triggers: hover, press, focus, expand, filter, drag, submit, success, error or navigation.
 - Do use CSS transitions or animation with an explicit property, trigger, duration, easing curve and reduced-motion fallback.
 - Do report the files changed, the states and viewports checked, and anything not checked.
@@ -131,6 +132,7 @@ Reject the treatment when it is generic, vague, equal-weight, or decorative with
 | Hierarchy | One focal point and one primary action lead the reading order | Cards, badges and buttons compete equally |
 | Evidence | Claims use real content or are marked assumptions | Invented logos, stats or testimonials |
 | Layout | Alignment, grouping, section width and heights are intentional | Clipping, overlap, unexplained blank space or unrelated grids |
+| Consistency | Sections share container, type, radius, border and control rules | A section looks imported from another template or borders dominate content |
 | Asset use | Media is specific, legible and subject-led | Generic image or empty device frame |
 | Mobile | Content reflows without clipping or overlap | Desktop layout is squeezed into a phone |
 | Accessibility | Names, focus, contrast, target size, state cues and motion are checked | A visual treatment removes a usable state |

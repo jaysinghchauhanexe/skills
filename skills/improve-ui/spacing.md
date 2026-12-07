@@ -66,20 +66,26 @@ Align related content to the same edge and baseline. Do not use spacing to compe
 
 ## Containers and sections
 
+Choose the container width from the product surface instead of applying one narrow max-width everywhere. Use roughly `1120px–1280px` for dense utility or editorial pages, and allow `1280px–1440px` for software/product marketing pages whose hero, product preview or bento grid needs room. Keep copy columns readable inside the wider container; widening the page must not widen paragraphs indefinitely.
+
+At wide desktop widths, increase the container before increasing empty side margins. At phone and tablet widths, keep the same alignment contract but change the composition and reading order. Do not force a 1120px cap on a 1440px product page when it creates unused space beside the actual product artifact.
+
 Give page content a readable maximum width and consistent inline padding. Let the page background reach the viewport edge while the content aligns to the shared container.
 
 ```css
 .container {
-  width: min(100% - 32px, 1120px);
+  width: min(100% - 32px, 1280px);
   margin-inline: auto;
 }
 
 @media (min-width: 768px) {
   .container {
-    width: min(100% - 64px, 1120px);
+    width: min(100% - 64px, 1280px);
   }
 }
 ```
+
+Use a larger named token such as `--container-wide: 1440px` only when the page's product visual or grid actually needs it. Keep `max-width` on text blocks even inside a wide container.
 
 For a landing page, this container is a page-wide alignment contract, not a suggestion for one section. Reuse the same max-width, inline padding and breakpoint rules for the hero, feature sections and proof sections. A narrow image belongs inside the container; it must not cause its parent section to adopt a smaller width. If a section intentionally uses a reading measure, make that choice explicit and keep full-width backgrounds, dividers and alignment edges intact.
 

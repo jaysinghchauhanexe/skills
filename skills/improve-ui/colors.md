@@ -47,6 +47,10 @@ If the site already uses HEX, RGB, HSL, Display-P3 or another defined format, pr
 
 ## Build a useful hierarchy
 
+Use at least two border roles when the surface needs boundaries: a quiet default border and a stronger focus/active border. On dark surfaces, keep the default border in the low-contrast range—usually a light neutral mixed at roughly 8–16% opacity—and reserve roughly 18–28% or the focus color for focus, selected or active states. Never use opaque white or full-strength brand red as the default border for every tile.
+
+Make the border quieter than primary text and usually quieter than secondary text. If a border is the first thing noticed in a screenshot, reduce its opacity, remove it, or let surface contrast do the separation.
+
 Use color to separate surfaces, establish text hierarchy and communicate state. A practical text hierarchy usually includes primary, secondary, placeholder and disabled roles.
 
 Do not make every element colorful. Strong color should signal action, status, selection or brand, not decorate every container.

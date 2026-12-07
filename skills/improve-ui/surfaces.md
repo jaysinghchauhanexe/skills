@@ -89,6 +89,10 @@ Using the same radius on both layers often creates uneven corners.
 
 ## Borders
 
+Use a two-level border system: `border-subtle` for default grouping and `border-strong` only for focus-visible, selected, active or explicitly emphasized states. On dark pages, default borders should read as structure, not as bright outlines. Start with a low-opacity neutral or `color-mix()` token and compare the result in grayscale.
+
+Do not use a high-contrast border on every bento tile, card and section. If neighboring surfaces already differ, remove the border. If a border is needed, keep its color and weight consistent across the section and transition its color or opacity instead of switching it instantly.
+
 Use borders for boundaries, grouping and control states when surface contrast is insufficient or a border is explicitly requested. Keep the weight stable so hover or focus does not move surrounding content.
 
 ```css
@@ -100,6 +104,8 @@ Use borders for boundaries, grouping and control states when surface contrast is
   border-color: var(--color-border-strong);
 }
 ```
+
+Keep `--color-border-strong` reserved for interaction or emphasis. Do not make every card use the hover/active value at rest.
 
 For shadows that act as a border, keep a transparent border in the base layout only when that stable box size is needed for forced-colors mode or a hover/focus state; do not use it as a permanent visual border on every card.
 

@@ -57,6 +57,8 @@ For the exact workflow, prohibitions and finish gate, use [`SKILL.md`](SKILL.md)
 - Do choose typography deliberately: pair a characterful headline face with a quiet body/UI face or use one family with a demonstrated range; define the scale, weights and spacing.
 - Do use real product artifacts or believable fake UI; do not use a tilted black phone, smooth blue glow or default pill CTA as a substitute for art direction.
 - Do transition borders, surfaces and shadows between component states; do not change them instantaneously.
+- Do use quiet default borders and reserve bright borders for focus, selected or active states.
+- Do use a wider container for software/product marketing pages when the product visual or grid needs it, while keeping text measures readable.
 - Do study two to four current references, including Mobbin for product flows, and borrow structure or interaction—not branding or exact layouts.
 - Do verify applicable viewports and reachable states.
 - Do report what was checked and use `GATE: PASS`, `GATE: OPEN` or `GATE: ERROR`.
@@ -64,6 +66,7 @@ For the exact workflow, prohibitions and finish gate, use [`SKILL.md`](SKILL.md)
 - Do not ship a page that is only centered copy, buttons and a small screenshot when the product supports richer composition.
 - Do not stack trends, add motion without a trigger, or copy a reference site's identity.
 - Do not use smooth blue/purple/pink blur gradients, gradient text, generic heavy sans typography or device mockups by default.
+- Do not use high-contrast borders on every card, tile or section, or force every page into a narrow 1120px container.
 - Do not add visual treatments without a clear task, state, relationship or content role.
 
 ## Research anchors
