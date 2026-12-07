@@ -41,18 +41,17 @@ npx skills add jaysinghchauhanexe/skills --skill improve-ui
 - [`badge.md`](badge.md) — status, category and count badges
 - [`severity.md`](severity.md) — review severity, confidence and verdict reporting
 
-## Design principles
+## Operating rules
 
-For page-level work, use the brief, direction card, hard bans, browser checks and finish-gate workflow in [`SKILL.md`](SKILL.md).
+For the exact workflow, prohibitions and finish gate, use [`SKILL.md`](SKILL.md).
 
-- Fix hierarchy, usability and layout before adding surface polish.
-- Reuse existing tokens, components, icons and interaction patterns.
-- Do not use decorative dots, circles or marker shapes as UI decoration.
-- Account for focus, disabled, loading, empty, success and error states when applicable.
-- Preserve keyboard access, readable contrast, non-color state cues and reduced-motion behavior.
-- Check narrow, medium and wide layouts before finishing.
-- Make every badge, button, icon, surface and visual effect earn its semantic or interaction role.
-- Use product-specific content and hierarchy before adding decoration or novelty.
+- Do inspect the real surface and existing design system before editing.
+- Do fix hierarchy, actions, interaction states, layout and accessibility before polish.
+- Do reuse existing tokens, components, icons and interaction patterns.
+- Do verify applicable viewports and reachable states.
+- Do report what was checked and use `GATE: PASS`, `GATE: OPEN` or `GATE: ERROR`.
+- Do not invent product facts or use decorative dots, circles or marker shapes.
+- Do not add visual treatments without a clear task, state, relationship or content role.
 
 ## Research anchors
 
