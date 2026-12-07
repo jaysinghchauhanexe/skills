@@ -27,6 +27,7 @@ Use this skill to improve any existing website or interface: marketing, editoria
 - Do use one page-wide container contract, type system, radius family, border hierarchy and surface ladder; vary composition without changing the underlying grammar.
 - Do add microinteractions to meaningful triggers: hover, press, focus, expand, filter, drag, submit, success, error or navigation.
 - Do use CSS transitions or animation with an explicit property, trigger, duration, easing curve and reduced-motion fallback.
+- Do use scroll-based animation when it clarifies the order, relationship or progression of a section; for multi-part explanations, choreograph the content as a readable sequence with a stable final state. Use [section-motion.md](section-motion.md).
 - Do report the files changed, the states and viewports checked, and anything not checked.
 
 - Do not invent testimonials, customers, logos, metrics, prices, addresses, capabilities or product data.
@@ -44,6 +45,7 @@ Use this skill to improve any existing website or interface: marketing, editoria
 - Do not use a trend inventory as a design direction. Select a small set of techniques that reinforce one product story.
 - Do not add microinteractions without a user trigger, visible result or state change.
 - Do not use arbitrary spring physics, linear easing, infinite loops or scroll-jacking as decoration.
+- Do not pin, scrub, hide or delay essential content just to imitate award-site spectacle; preserve normal document flow, reverse-scroll behavior, keyboard access and a useful no-JavaScript state.
 
 ## Mandatory workflow
 
@@ -159,6 +161,7 @@ Read only the files relevant to the surface being changed. Treat their anti-patt
 - [fake-ui.md](fake-ui.md) for small believable product UI used as a visual artifact or feature illustration; use the `stageshow` skill for the full faux-product-demo workflow when that is the actual task.
 - [badge.md](badge.md) for status, category and count badges.
 - [severity.md](severity.md) for review severity, confidence, coverage and verdicts.
+- [section-motion.md](section-motion.md) for scroll-linked section choreography, dense explanatory sections, responsive behavior and reduced-motion fallbacks.
 
 ## Result report
 

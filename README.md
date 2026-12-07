@@ -16,6 +16,7 @@ The skill includes focused references for:
 - colors, gradients and surfaces
 - spacing and typography
 - visual composition and quality review
+- scroll-linked section choreography
 - severity, confidence and review reporting
 
 ## Install

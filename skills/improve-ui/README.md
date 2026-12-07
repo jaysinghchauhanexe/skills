@@ -13,6 +13,7 @@ Use this skill when reviewing or improving any existing website, page, section, 
 - buttons, badges, icons and surfaces
 - accessibility and keyboard interaction
 - visual composition and restrained polish
+- purposeful scroll-based section choreography
 
 The skill is intended for improving an existing interface. It does not replace the project's established product intent, component patterns or design system.
 
@@ -42,6 +43,7 @@ npx skills add jaysinghchauhanexe/skills --skill improve-ui
 - [`fake-ui.md`](fake-ui.md) — small believable product UI artifacts and previews
 - [`badge.md`](badge.md) — status, category and count badges
 - [`severity.md`](severity.md) — review severity, confidence and verdict reporting
+- [`section-motion.md`](section-motion.md) — scroll-linked choreography for sections with multiple explanations
 
 ## Operating rules
 
@@ -53,6 +55,7 @@ For the exact workflow, prohibitions and finish gate, use [`SKILL.md`](SKILL.md)
 - Do give the page a deliberate visual point of view with expressive type, a surface system, a product-specific motif and a composed focal area.
 - Do use bento/editorial composition, layered depth, oversized type, image-led sections, interactive previews and purposeful microinteractions when they fit the product.
 - Do define motion as a trigger, property, duration, easing curve and result; provide a reduced-motion path.
+- Do use scroll-based motion when it clarifies sequence, pairing, progression or unfolding; for dense explanatory sections, make the reading order explicit and keep a useful resting state.
 - Do research typography and gradients as systems: assign type roles, balance headings, give gradients a material or spatial job, and define mobile fallbacks.
 - Do choose typography deliberately: pair a characterful headline face with a quiet body/UI face or use one family with a demonstrated range; define the scale, weights and spacing.
 - Do use real subject matter, media or believable fake UI when the page needs a visual artifact; do not use a tilted black phone, smooth blue glow or default pill CTA as a substitute for art direction.
@@ -67,6 +70,7 @@ For the exact workflow, prohibitions and finish gate, use [`SKILL.md`](SKILL.md)
 - Do not invent product facts or use decorative dots, circles or marker shapes.
 - Do not ship a page that is only centered copy, buttons and a small screenshot when the product supports richer composition.
 - Do not stack trends, add motion without a trigger, or copy a reference site's identity.
+- Do not use scroll-jacking, long blank pinning, hidden essential copy, or effects that fail on reverse scroll, touch, keyboard navigation or reduced motion.
 - Do not use smooth blue/purple/pink blur gradients, gradient text, generic heavy sans typography or device mockups by default.
 - Do not use a generic left-copy/right-visual hero, a focal asset trapped in a glowing rounded panel, or a CTA with no nearby site-specific proof when proof exists.
 - Do not use high-contrast borders on every card, tile or section, or force every page into a narrow 1120px container.
