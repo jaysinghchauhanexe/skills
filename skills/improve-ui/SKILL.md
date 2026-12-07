@@ -1,6 +1,6 @@
 ---
 name: improve-ui
-description: Improve an existing web interface by applying explicit rules for hierarchy, layout, accessibility, responsive behavior and restrained visual polish without changing its product intent.
+description: Improve an existing web interface with explicit rules for modern visual composition, hierarchy, layout, accessibility, responsive behavior and purposeful motion without changing its product intent.
 ---
 
 # Improve UI
@@ -19,6 +19,11 @@ Use this skill to improve an existing web interface. Inspect the real page, comp
 - Do check the changed surface at narrow, medium and wide viewports.
 - Do check every applicable reachable state: default, hover, focus-visible, pressed, disabled, loading, empty, success and error.
 - Do preserve semantic HTML, keyboard access, visible focus, readable contrast, non-color state cues and reduced-motion behavior.
+- Do give the page a deliberate visual point of view: expressive type, a defined surface system, a product-specific visual motif and a composed focal area.
+- Do use modern composition techniques when they fit the product: bento grids, editorial or asymmetric grids, layered depth, oversized type, image-led sections, interactive product previews, scroll-linked reveals or tactile surfaces.
+- Do make every custom component feel authored for the product while keeping shared tokens, interaction rules and accessibility behavior consistent.
+- Do add microinteractions to meaningful triggers: hover, press, focus, expand, filter, drag, submit, success, error or navigation.
+- Do use CSS transitions or animation with an explicit property, trigger, duration, easing curve and reduced-motion fallback.
 - Do report the files changed, the states and viewports checked, and anything not checked.
 
 - Do not invent testimonials, customers, logos, metrics, prices, addresses, capabilities or product data.
@@ -30,6 +35,11 @@ Use this skill to improve an existing web interface. Inspect the real page, comp
 - Do not remove keyboard access, focus indicators, readable contrast or reduced-motion support for visual reasons.
 - Do not create clipping, overlap or accidental horizontal scrolling.
 - Do not use generic stock or generated imagery when it could represent any company in the category.
+- Do not make the interface intentionally plain, static or “safe” when the brief and product allow expressive composition.
+- Do not copy a reference site's branding, copy, layout measurements or signature effect. Borrow the interaction idea or composition principle only.
+- Do not use a trend inventory as a design direction. Select a small set of techniques that reinforce one product story.
+- Do not add microinteractions without a user trigger, visible result or state change.
+- Do not use arbitrary spring physics, linear easing, infinite loops or scroll-jacking as decoration.
 
 ## Mandatory workflow
 
@@ -37,8 +47,9 @@ Use this skill to improve an existing web interface. Inspect the real page, comp
 2. Preserve all required facts and content. Mark assumptions; never present assumptions as facts.
 3. Fix the highest-impact issue first using this order: hierarchy and actions, interaction states, layout and responsive behavior, typography and readability, color and contrast, then surface polish.
 4. Build or adjust the composition before tuning individual decoration. Keep one clear focal point and one clear primary action.
-5. Verify the result in a real browser when available at `1440px`, `1024px`, `768px` and `390px` for page work. For component work, inspect the component in surrounding content and at the narrowest supported width.
-6. Run the finish gate below. Report `GATE: PASS` only when all applicable checks were inspected and no fixable high-impact issue remains. Report `GATE: OPEN` when a known issue is intentionally deferred. Report `GATE: ERROR` when a required route, asset, state or browser inspection could not run.
+5. Add the modern craft layer: choose a visual motif, a distinctive composition, a surface/depth treatment and purposeful motion. Use the relevant reference below. Do not add all techniques at once.
+6. Verify the result in a real browser when available at `1440px`, `1024px`, `768px` and `390px` for page work. For component work, inspect the component in surrounding content and at the narrowest supported width.
+7. Run the finish gate below. Report `GATE: PASS` only when all applicable checks were inspected and no fixable high-impact issue remains. Report `GATE: OPEN` when a known issue is intentionally deferred. Report `GATE: ERROR` when a required route, asset, state or browser inspection could not run.
 
 For page-level work, define these decisions before markup: product and audience, primary action, hard facts, voice, type roles, semantic color roles, shape/radius roles, focal material and one purposeful motion behavior. Do not use “modern,” “clean,” “premium,” “futuristic” or “AI” as the decision itself. If the brief lacks product-specific facts, use the existing product evidence and state the smallest assumption.
 
@@ -57,6 +68,46 @@ For page-level work, define these decisions before markup: product and audience,
 - Never animate every element or add scroll effects that do not reveal hierarchy or state.
 
 Break a prohibition only when the existing brand, explicit brief or user task gives that pattern a specific job. State that job in the result report.
+
+## Modern craft quality floor
+
+Do not ship a page that is only a centered heading, paragraph, buttons and a small screenshot. For a landing page or marketing surface, include at least three of these when the product supports them:
+
+- a large, legible product state or real visual artifact;
+- a non-uniform composition such as a bento, editorial, asymmetric or overlapping grid;
+- a distinctive type treatment with intentional measure, scale contrast or inline media;
+- layered surfaces with clear depth, material or lighting logic;
+- a responsive interaction or microinteraction tied to a real action;
+- a scroll or entrance transition that reveals hierarchy without delaying access;
+- a product-specific illustration, diagram, data visualization or interactive preview.
+
+Do not satisfy this floor with empty gradients, random blobs, fake logos, decorative dots, generic 3D objects or a pile of unrelated cards. On a utility product, choose the applicable techniques; do not force a marketing treatment onto a dense task surface.
+
+## Reference-study workflow
+
+When the user provides screenshots or asks for current design references:
+
+1. Inspect two to four references, including [Mobbin web patterns](https://mobbin.com/explore/web) when the surface is a product flow or web app.
+2. Extract the reference's structure, focal object, type relationship, surface behavior, interaction and motion—not its brand identity.
+3. Write a short comparison before coding: `borrow`, `adapt`, `reject`.
+4. Combine at most two major reference patterns in one section. Keep the product's content and design system as the source of truth.
+5. Verify that the result still works without the reference's logo, colors or exact composition.
+
+Do not claim that a page is modern because it contains a bento grid, dark mode, glass, gradients or animation. Judge it by hierarchy, specificity, responsiveness, interaction quality and whether the visual language belongs to the product.
+
+## Motion and microinteraction rules
+
+- Do define each motion as `trigger → property → duration → easing → result` before implementing it.
+- Do use transform and opacity for entrance and exit motion when possible; do not animate layout-heavy properties when a composited alternative communicates the same change.
+- Do use a standard easing curve for utility motion and a custom cubic Bézier only when its overshoot or emphasis has a named purpose. Start with `cubic-bezier(0.2, 0, 0, 1)` for responsive UI movement or `cubic-bezier(0.4, 0, 0.2, 1)` for standard ease-in-out motion, then verify the result in context.
+- Do keep hover and focus feedback fast, state transitions readable, and large section reveals subordinate to content access.
+- Do preserve the end state after the motion; never animate an element away from the information the user needs.
+- Do provide a `prefers-reduced-motion: reduce` path that removes parallax, large travel and nonessential looping while preserving state changes and hierarchy.
+- Do use one or two choreographed moments per section, not an animation on every element.
+
+- Do not make motion the only way to discover content.
+- Do not use scroll-jacking, infinite decorative loops, delayed essential copy or motion that blocks keyboard or touch interaction.
+- Do not use a cubic Bézier, spring or stagger merely because it looks “premium.” Name the relationship it clarifies.
 
 ## Required design checks
 
@@ -93,6 +144,8 @@ Read only the files relevant to the surface being changed. Treat their anti-patt
 - [spacing.md](spacing.md) for containers, gaps and responsive rhythm.
 - [surfaces.md](surfaces.md) for cards, borders, radii, shadows and images.
 - [visual-quality.md](visual-quality.md) for composition, heroes, dashboards and repeated cards.
+- [bento-grids.md](bento-grids.md) for bento, editorial, asymmetric and overlapping grid composition.
+- [fake-ui.md](fake-ui.md) for small believable product UI used as a visual artifact or feature illustration; use the `stageshow` skill for the full faux-product-demo workflow when that is the actual task.
 - [badge.md](badge.md) for status, category and count badges.
 - [severity.md](severity.md) for review severity, confidence, coverage and verdicts.
 

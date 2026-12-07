@@ -38,6 +38,8 @@ npx skills add jaysinghchauhanexe/skills --skill improve-ui
 - [`spacing.md`](spacing.md) — spacing rhythm and responsive layout
 - [`surfaces.md`](surfaces.md) — cards, borders, shadows and optical alignment
 - [`visual-quality.md`](visual-quality.md) — composition and visual-quality review
+- [`bento-grids.md`](bento-grids.md) — bento, editorial, asymmetric and overlapping grids
+- [`fake-ui.md`](fake-ui.md) — small believable product UI artifacts and previews
 - [`badge.md`](badge.md) — status, category and count badges
 - [`severity.md`](severity.md) — review severity, confidence and verdict reporting
 
@@ -48,11 +50,17 @@ For the exact workflow, prohibitions and finish gate, use [`SKILL.md`](SKILL.md)
 - Do inspect the real surface and existing design system before editing.
 - Do fix hierarchy, actions, interaction states, layout and accessibility before polish.
 - Do reuse existing tokens, components, icons and interaction patterns.
+- Do give the page a deliberate visual point of view with expressive type, a surface system, a product-specific motif and a composed focal area.
+- Do use bento/editorial composition, layered depth, oversized type, image-led sections, interactive previews and purposeful microinteractions when they fit the product.
+- Do define motion as a trigger, property, duration, easing curve and result; provide a reduced-motion path.
+- Do study two to four current references, including Mobbin for product flows, and borrow structure or interaction—not branding or exact layouts.
 - Do verify applicable viewports and reachable states.
 - Do report what was checked and use `GATE: PASS`, `GATE: OPEN` or `GATE: ERROR`.
 - Do not invent product facts or use decorative dots, circles or marker shapes.
+- Do not ship a page that is only centered copy, buttons and a small screenshot when the product supports richer composition.
+- Do not stack trends, add motion without a trigger, or copy a reference site's identity.
 - Do not add visual treatments without a clear task, state, relationship or content role.
 
 ## Research anchors
 
-The guidance is informed by established design-system and accessibility practice: [WCAG 2.2](https://www.w3.org/TR/WCAG22/), [Carbon tags and status indicators](https://www.carbondesignsystem.com/building-blocks/core/components/tag/guidelines), [GOV.UK buttons](https://design-system.service.gov.uk/components/button/), [GOV.UK spacing](https://design-system.service.gov.uk/styles/spacing/), [Material cards and elevation](https://m2.material.io/go/design-cards/), and [MDN reduced-motion guidance](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using_for_accessibility). These are decision anchors, not templates to reproduce.
+The guidance is informed by established design-system and accessibility practice: [WCAG 2.2](https://www.w3.org/TR/WCAG22/), [Mobbin web patterns](https://mobbin.com/explore/web), [Carbon tags and status indicators](https://www.carbondesignsystem.com/building-blocks/core/components/tag/guidelines), [GOV.UK buttons](https://design-system.service.gov.uk/components/button/), [GOV.UK spacing](https://design-system.service.gov.uk/styles/spacing/), [Material motion and easing](https://m1.material.io/motion/duration-easing.html), [Material cards and elevation](https://m2.material.io/go/design-cards/), and [MDN reduced-motion guidance](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using_for_accessibility). These are decision anchors, not templates to reproduce.
