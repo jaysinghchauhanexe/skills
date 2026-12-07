@@ -1,0 +1,85 @@
+# Visual quality and composition
+
+Use this reference for hero sections, landing pages, dashboards and any surface where the interface feels technically correct but visually generic. The goal is a deliberate composition with clear hierarchy, not decoration for its own sake.
+
+## Start with composition
+
+Before changing colors or adding cards, identify:
+
+- the one message the section should communicate;
+- the primary action and its visual weight;
+- the strongest visual anchor, such as a product preview, workflow, chart or object;
+- the alignment line shared by the copy, visual and following sections.
+
+## Landing-page composition
+
+Treat the homepage as one continuous visual journey rather than a stack of independently sized sections. Establish a single page container or grid with shared inline edges, gutters and responsive breakpoints. Every major section should inherit that grid, including sections whose media is narrower than the hero. Keep the section background and divider full width; constrain only the inner content that genuinely needs a readable measure.
+
+If a screenshot, phone mockup or card is low width, place it in a deliberate visual column inside the shared grid. Do not shrink the entire section to the asset's width. A wide section with a controlled visual column gives the eye a clear path and prevents the page from feeling like unrelated blocks.
+
+The hero product visual is usually the strongest conversion asset on a product homepage. Give it enough scale to sell the product: on wide screens, let the media occupy roughly 40–55% of the hero composition or reach a meaningful viewport height, subject to the asset's aspect ratio and the copy's readability. A phone mockup should be large enough for its primary screen state and key controls to be recognizable without zooming. Do not reduce the hero image to a small thumbnail simply to preserve empty space or equal column widths.
+
+Use the image's natural focal point to set the composition. Let the device, dashboard or product surface bleed toward the viewport edge, crop nonessential frame space, or overlap the hero background when that increases presence. Keep the core UI content sharp and visible; never let decorative framing occupy more space than the product itself. On mobile, move the visual below the copy but preserve a prominent scale and show the most persuasive state first.
+
+For an eye-catching but trustworthy homepage, make the hero prove the product immediately: pair a specific promise with a realistic product state, one clear primary action, and concise evidence such as a transaction result, security cue, customer proof or transparent pricing detail. Give the product visual enough scale to read; use cropping, edge bleed or an asymmetric column when that creates momentum. Avoid generic abstract blobs, empty device frames and collections of floating cards that make the product feel less credible. When a CTA, proof row or product card needs a symbol and no icon library exists, use a restrained custom inline SVG for a familiar action or state rather than a text glyph or decorative marker.
+
+If the brand language supports Liquid Glass or glassmorphism, use one or two translucent focal surfaces to create depth around the product preview or navigation. Keep the core message, CTA and proof on a stable readable surface; do not turn the whole page into a blurred stack of cards. The effect should make the product feel more dimensional and trustworthy, not obscure the interface.
+
+Prefer a composed split layout over two unrelated columns. On wide screens, give the copy and visual different but intentional widths, align them on a meaningful vertical axis, and let the visual extend toward the edge when that creates momentum. Do not leave a large empty half of the hero unless the emptiness is an intentional brand treatment.
+
+For a product hero, the product preview should prove the promise. Use realistic content hierarchy, a focal state and one or two supporting details. Avoid a generic empty rectangle, a screenshot that is too small to read, or several floating cards competing for attention. If the product preview cannot be recognized at the first viewport, increase its rendered size or simplify the surrounding composition before adding decoration.
+
+## Build a surface ladder
+
+Use a small, named hierarchy rather than styling every container independently:
+
+```text
+page background → section background → raised surface → interactive state
+```
+
+Each level needs a clear role. Usually two or three visible surface levels are enough. A raised surface should be lighter or darker than the surface behind it; choose the direction that preserves the theme's sense of elevation. On a light page, a card may be `#ededed` against `#fff`; on a dark page, it may be `#1a1a1a` against `#0a0a0a`.
+
+Use no border when the surface contrast is already doing the separation. Use a subtle border only when the two surfaces are the same or nearly indistinguishable, or when the user explicitly requests one. Do not combine a strong surface shift, strong border, heavy shadow and large radius on the same card; that creates a UI kit look instead of hierarchy.
+
+### Section contrast
+
+Use section-level color changes to create rhythm, grouping and a clear sense of progression. The change can be subtle—such as a near-black page background moving to a slightly raised charcoal panel—or more pronounced when a proof, pricing or CTA section needs emphasis. Keep the transition intentional and tied to a change in content or task.
+
+On dark pages, avoid placing every section on the exact same black surface. Use a small set of named tokens such as page, muted, raised and brand surfaces, then repeat them consistently. Do not alternate colors mechanically between every section, and do not use saturated backgrounds behind dense text. Maintain readable contrast for text, icons, controls and focus states across every section surface.
+
+## Hero section decisions
+
+- Keep the eyebrow, headline, supporting copy and actions as one readable group; do not let decorative elements interrupt their scan path.
+- Give the headline the strongest typographic contrast and a controlled measure. Break lines because of meaning and composition, not by inserting arbitrary line breaks.
+- Use one primary CTA. A secondary action can be quieter, but it must still look intentional and remain legible in both themes.
+- Give the hero a distinctive product-led focal point and a reason to continue scrolling: show the next meaningful workflow, proof point or benefit below the fold, with a clear spatial relationship to the hero rather than an arbitrary gap.
+- Keep the hero and following sections on the same container edges. If the hero uses a wide split composition, do not make the next section visibly narrower unless the narrower measure is a deliberate reading-width treatment for text.
+- Use section height to support the content, not to create empty space. If the next section is important, let a hint of it appear or use a strong transition so the page has forward motion.
+- Treat light and dark themes as designed compositions. Rebalance surface steps, muted text, borders, shadows and brand colors instead of mechanically inverting values.
+
+## Cards and repeated content
+
+Repeated cards should form a rhythm: consistent top alignment, content density, internal padding and action placement. If every card has equal visual weight, remove unnecessary decoration and use typography or spacing to establish the primary item.
+
+Use a card when it groups content that benefits from separation or independent interaction. Do not wrap every text block in a card. A row, list, or section can often be clearer with a shared background and dividers; use those dividers only when the grouping needs them.
+
+For nested content, reduce at least one of contrast, radius, shadow or padding. Nested cards should read as children of the parent, not as a second competing grid.
+
+## Polish that survives implementation
+
+- Use semantic color tokens and existing component primitives before adding one-off values.
+- Keep icon family, stroke weight and optical size consistent; icons should support scanning rather than become decoration.
+- Prefer one radius family with smaller radii for nested controls and media.
+- Use shadows to communicate elevation sparingly. In dark mode, a small light ring or surface step usually survives better than a black blur.
+- Use dividers, borders and shadows as separate tools. A divider organizes siblings; a border defines a same-surface boundary; a shadow communicates elevation.
+- Check the result at the target viewport, then at a narrow viewport. If the desktop composition collapses into a cramped or oversized stack, redesign the order and spacing rather than merely shrinking it.
+
+## Quality bar
+
+Before finishing, ask:
+
+1. Can a user identify the promise, primary action and next step in a few seconds?
+2. Is there a clear focal point, or do all cards and controls compete equally?
+3. Does every surface have a reason to exist and a visible relationship to the surface behind it?
+4. Would the layout still feel intentional with borders and shadows removed?
+5. Does the composition remain coherent in both light and dark themes and at narrow widths?

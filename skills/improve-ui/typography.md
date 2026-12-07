@@ -1,0 +1,158 @@
+# Typography
+
+Use this reference when reviewing or changing type. First inspect the site's existing type scale, font files, CSS variables, component styles or Tailwind theme. If the system is coherent, preserve it. Change it only when the scale, hierarchy, readability or responsive behavior is visibly wrong.
+
+## Adapt to the site's character
+
+Do not flatten a distinctive design into a generic type system. Some products intentionally use very large, heavy or strongly bold typography. Keep that character when it supports the brand and remains readable.
+
+Change an existing type style when it causes a concrete problem, such as:
+
+- Heading levels that are too similar to establish hierarchy.
+- Large or bold text that overwhelms the primary task.
+- Body text that is too small, cramped or difficult to scan.
+- Line-height that causes collisions or excessive gaps.
+- Inconsistent sizes that make repeated components feel unrelated.
+- Text wrapping that breaks the layout at realistic widths.
+
+## Default size rhythm
+
+Use a `4px` step as the default size rhythm when no established scale exists. Typical values include `16px`, `20px`, `24px`, `28px`, `32px` and `40px`. The rhythm is a starting point, not a reason to change a successful existing design.
+
+Use the following heading scale as a practical baseline:
+
+| Token | Hand-tuned | Perfect fourth (`×1.333`) |
+| --- | ---: | ---: |
+| `h6` | `14px` | `14px` |
+| `h5` | `16px` | `16px` |
+| `h4` section heading | `20px` | `21px` |
+| `h3` | `24px` | `28px` |
+| `h2` | `32px` | `38px` |
+| `h1` | `40px` | `50px` |
+
+Prefer the hand-tuned values for interfaces that need a compact, controlled scale. Use the perfect-fourth values when the design benefits from stronger editorial contrast. Do not mix both columns randomly.
+
+## H4 as an eyebrow or pre-heading
+
+In many interfaces, `h4` is used as a pre-heading or eyebrow above a larger heading. In that role, it should match the base font size rather than the `20px` section-heading value:
+
+- Use `16px` when the base text size is `16px`.
+- Use `14px` when the base text size is `14px`.
+
+Keep the semantic heading level separate from its visual size. An `h4` can be `16px` or `14px` when it introduces the next heading, especially when its distinction comes from weight, color, letter-spacing or casing.
+
+```css
+.eyebrow,
+h4.eyebrow {
+  font-size: var(--type-body-size, 16px);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+}
+
+.section-heading,
+h4.section-heading {
+  font-size: 20px;
+  line-height: 1.2;
+}
+```
+
+Do not enlarge an eyebrow to `20px` just because the element is an `h4`. Use the larger `h4` style only when it is functioning as a true section heading.
+
+## Weight, line-height and measure
+
+- Use weight to clarify hierarchy, not to make every label feel important.
+- Keep body text at a comfortable reading weight. Reserve the heaviest weight for headings, key metrics or deliberate brand expression.
+- Use tighter line-height for large headings and more generous line-height for paragraphs.
+- Keep long-form text near `45–75` characters per line where possible.
+- Avoid all-caps for long strings. If uppercase is required, increase tracking slightly and keep the text short.
+- Define text styles as a complete set: family, size, weight, line-height, letter-spacing and color.
+
+```css
+:root {
+  --type-body-size: 16px;
+  --type-body-leading: 1.5;
+  --type-heading-leading: 1.1;
+  --type-h1-size: 40px;
+  --type-h2-size: 32px;
+  --type-h3-size: 24px;
+}
+
+.heading-xl {
+  font-size: var(--type-h1-size);
+  font-weight: 700;
+  line-height: var(--type-heading-leading);
+  letter-spacing: -0.02em;
+}
+
+.body {
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-leading);
+}
+```
+
+## Responsive type
+
+Scale large display text down when it would dominate a small viewport or force awkward wrapping. Keep body text readable instead of shrinking it to solve layout problems.
+
+```css
+.heading-xl {
+  font-size: clamp(32px, 5vw, 50px);
+  line-height: 1.05;
+}
+```
+
+Test headings with realistic content, including long words, translated strings and narrow screens. Do not fix wrapping by hiding meaningful text or forcing a fixed height.
+
+## Tailwind projects
+
+If the project uses Tailwind, inspect `tailwind.config.*`, `@theme`, CSS variables and existing utility patterns before adding classes. Reuse the project's named tokens when they exist.
+
+```html
+<h1 class="text-[40px] font-bold leading-[1.1] tracking-[-0.02em]">
+  Page title
+</h1>
+<p class="text-base leading-6 text-[var(--text-secondary)]">
+  Supporting explanation.
+</p>
+```
+
+For repeated values, prefer theme tokens over scattered arbitrary utilities:
+
+```js
+// tailwind.config.js
+export default {
+  theme: {
+    extend: {
+      fontSize: {
+        h1: ['40px', { lineHeight: '1.1', letterSpacing: '-0.02em' }],
+        h2: ['32px', { lineHeight: '1.15', letterSpacing: '-0.015em' }],
+        h3: ['24px', { lineHeight: '1.2' }],
+      },
+    },
+  },
+};
+```
+
+Do not add a new Tailwind scale when the project already has a functioning one. Extend only the missing token or correct the specific style that is inconsistent.
+
+## Good and bad examples
+
+Good. The hierarchy is visible, the scale is coherent and the body copy remains readable.
+
+```html
+<h1 class="text-[40px] font-bold leading-tight">Team settings</h1>
+<h2 class="mt-8 text-[24px] font-semibold leading-tight">Members</h2>
+<p class="mt-2 max-w-prose text-base leading-6">
+  Manage access and roles for everyone on your team.
+</p>
+```
+
+Bad. Random sizes, forced uppercase and an arbitrary line-height make the hierarchy inconsistent.
+
+```html
+<h1 style="font-size: 43px; line-height: 0.8;">TEAM SETTINGS</h1>
+<h2 style="font-size: 19px;">Members</h2>
+<p style="font-size: 11px; line-height: 11px;">Manage access and roles.</p>
+```
+
