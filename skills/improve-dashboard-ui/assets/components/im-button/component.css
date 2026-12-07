@@ -15,7 +15,7 @@
   border: 1px solid transparent; border-radius: var(--im-r-control);
   font: 500 var(--im-t-body)/1 var(--im-font); letter-spacing: 0;
   white-space: nowrap; cursor: pointer; text-decoration: none;
-  transition: background-color var(--im-dur) var(--im-ease), border-color var(--im-dur) var(--im-ease);
+  transition: background-color var(--im-dur) var(--im-ease), border-color var(--im-dur) var(--im-ease), transform 90ms var(--im-ease);
 }
 .im-btn svg { flex: none; width: 16px; height: 16px; }
 
@@ -39,7 +39,10 @@
 .im-btn--icon.im-btn--sm { width: 36px; }
 
 .im-btn[disabled], .im-btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
-.im-btn:active { transform: translateY(1px); }
+.im-btn:active { transform: translateY(1px) scale(0.985); }
+@media (prefers-reduced-motion: reduce) {
+  .im-btn:active { transform: none; }
+}
 
 /* a row of buttons: the parent owns the spacing */
 .im-btn-row { display: flex; align-items: center; gap: var(--im-s3); flex-wrap: wrap; }
