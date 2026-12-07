@@ -5,7 +5,7 @@ description: Improve an existing web interface with explicit rules for modern vi
 
 # Improve UI
 
-Use this skill to improve an existing web interface. Inspect the real page, component, styles, tokens and reachable states before editing. Preserve the product's intent, framework, design system, content and existing component patterns unless the user explicitly asks for a change.
+Use this skill to improve any existing website or interface: marketing, editorial, portfolio, ecommerce, documentation, dashboard, utility, form, page section or reusable component. Inspect the real page, component, styles, tokens and reachable states before editing. Preserve the site's intent, framework, design system, content and existing component patterns unless the user explicitly asks for a change.
 
 ## Follow these rules
 
@@ -21,7 +21,8 @@ Use this skill to improve an existing web interface. Inspect the real page, comp
 - Do preserve semantic HTML, keyboard access, visible focus, readable contrast, non-color state cues and reduced-motion behavior.
 - Do give the page a deliberate visual point of view: expressive type, a defined surface system, a product-specific visual motif and a composed focal area.
 - Do treat typography and gradients as authored systems: assign type roles, balance headings, give gradients a material or spatial job, and define a separate mobile fallback.
-- Do use modern composition techniques when they fit the product: bento grids, editorial or asymmetric grids, layered depth, oversized type, image-led sections, interactive product previews, scroll-linked reveals or tactile surfaces.
+- Do give any hero or opening section a designed relationship between its message, focal visual, primary action and supporting evidence when those elements exist; do not treat them as unrelated columns.
+- Do use modern composition techniques when they fit the site: bento grids, editorial or asymmetric grids, layered depth, oversized type, image-led sections, interactive previews, scroll-linked reveals or tactile surfaces.
 - Do make every custom component feel authored for the product while keeping shared tokens, interaction rules and accessibility behavior consistent.
 - Do use one page-wide container contract, type system, radius family, border hierarchy and surface ladder; vary composition without changing the underlying grammar.
 - Do add microinteractions to meaningful triggers: hover, press, focus, expand, filter, drag, submit, success, error or navigation.
@@ -37,7 +38,7 @@ Use this skill to improve an existing web interface. Inspect the real page, comp
 - Do not remove keyboard access, focus indicators, readable contrast or reduced-motion support for visual reasons.
 - Do not create clipping, overlap or accidental horizontal scrolling.
 - Do not use generic stock or generated imagery when it could represent any company in the category.
-- Do not use smooth blue/purple/pink blur gradients, gradient text, generic heavy sans typography or device mockups by default.
+- Do not use smooth blue/purple/pink blur gradients, gradient text, generic heavy sans typography or decorative mockups by default.
 - Do not make the interface intentionally plain, static or “safe” when the brief and product allow expressive composition.
 - Do not copy a reference site's branding, copy, layout measurements or signature effect. Borrow the interaction idea or composition principle only.
 - Do not use a trend inventory as a design direction. Select a small set of techniques that reinforce one product story.
@@ -57,6 +58,8 @@ Use this skill to improve an existing web interface. Inspect the real page, comp
 
 For page-level work, define these decisions before markup: product and audience, primary action, hard facts, voice, type roles, semantic color roles, shape/radius roles, focal material and one purposeful motion behavior. Do not use “modern,” “clean,” “premium,” “futuristic” or “AI” as the decision itself. If the brief lacks product-specific facts, use the existing product evidence and state the smallest assumption.
 
+For a section or reusable component, apply the same rules locally: identify its role, parent surface, sibling relationship, primary interaction and reachable states; choose one distinctive treatment that belongs to the site's system; then verify it at the narrowest supported width. Do not force a hero, bento grid, proof row, gradient or decorative media into a component that does not need it.
+
 ## Global visual prohibitions
 
 - Never use decorative dots, circles, bullets, small marker shapes or pseudo-elements anywhere in the interface. This includes eyebrow markers, badge markers, status dots, feature separators, card labels and timeline points.
@@ -64,6 +67,7 @@ For page-level work, define these decisions before markup: product and audience,
 - Never use Unicode glyphs as substitute icons when a familiar inline SVG can be used.
 - Never use centered generic “Build faster with AI” hero copy with a purple-blue glow as a default pattern.
 - Never make a hero from only gradients, abstract blobs, empty device frames or floating mini-cards.
+- Never use the default hero recipe of left-aligned sans copy beside a focal visual trapped inside a glowing rounded rectangle when a more integrated composition is possible. A phone is only one example.
 - Never use equal feature cards unless the content actually contains equal concepts.
 - Never use logo clouds, fake proof, invented metrics or generic “trusted by” sections.
 - Never add a badge, sparkle, pill, glass panel, gradient or animation only to fill empty space.
@@ -75,7 +79,7 @@ Break a prohibition only when the existing brand, explicit brief or user task gi
 
 ## Modern craft quality floor
 
-Do not ship a page that is only a centered heading, paragraph, buttons and a small screenshot. For a landing page or marketing surface, include at least three of these when the product supports them:
+Do not ship a page or prominent section that is only a centered heading, paragraph, buttons and a small screenshot. For a page-level or prominent section, include at least three of these when the content and medium support them:
 
 - a large, legible product state or real visual artifact;
 - a non-uniform composition such as a bento, editorial, asymmetric or overlapping grid;
@@ -85,7 +89,9 @@ Do not ship a page that is only a centered heading, paragraph, buttons and a sma
 - a scroll or entrance transition that reveals hierarchy without delaying access;
 - a product-specific illustration, diagram, data visualization or interactive preview.
 
-Do not satisfy this floor with empty gradients, random blobs, fake logos, decorative dots, generic 3D objects or a pile of unrelated cards. On a utility product, choose the applicable techniques; do not force a marketing treatment onto a dense task surface.
+For a hero or opening section, include a compact proof/detail row below or beside the primary CTA when the site has concrete supporting facts. Use two to four short items such as a process step, source, result, feature, material, credential or capability. Do not fill this row with invented metrics, logos or testimonials.
+
+Do not satisfy this floor with empty gradients, random blobs, fake logos, decorative dots, generic 3D objects or a pile of unrelated cards. On a task-focused surface, choose only the applicable techniques; do not force a marketing treatment onto a form, table, editor or workflow.
 
 ## Reference-study workflow
 

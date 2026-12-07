@@ -8,6 +8,8 @@ For a new visual direction, choose one characterful display or headline face and
 
 Make at least one deliberate typographic move when using a common font: pair it with a contrasting headline face, define a non-default scale, tune display tracking, use optical sizing, or create a product-specific numeral treatment. Do not change fonts without changing the hierarchy and spacing that make the choice intentional.
 
+For a hero or prominent introductory section, prefer a characterful display face for the main statement and a quieter reading/UI face for supporting copy and controls when the site's voice allows it. Use the display face for a short, specific statement—not for every heading. Add an accent word through typeface, italic, weight or color only when it carries meaning; never use a decorative accent word to imitate a reference.
+
 Do not make a page look modern by using the same heavy geometric sans, oversized white heading and pink gradient word everywhere. Define a type system with these roles before styling: display or headline, title, body, label and numeric/data where applicable. Give each role a reason, measure, weight and line-height.
 
 Use one family when it has enough range. Use two families only when the contrast has a named role—for example, an expressive display face paired with a neutral reading face. Do not pair fonts because they are individually fashionable. Do not use a display or script face for body copy, labels, prices or dense UI.

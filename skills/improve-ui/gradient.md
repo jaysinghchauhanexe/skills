@@ -31,7 +31,9 @@ Keep the number of stops small. Two stops are usually enough; add a third only w
 
 ## Hero and section backgrounds
 
-For a product hero, attach the strongest color event to the product visual or the section boundary—not to the whole viewport. Keep the copy region on a stable page or panel surface. If the visual is a phone, let the light support its silhouette and screen content; do not put an unrelated blue glow behind a dark phone just because the phone is the hero asset.
+For a hero or focal section, attach the strongest color event to the focal visual or the section boundary—not to the whole viewport. Keep the copy region on a stable page or panel surface. Let the light support the subject's silhouette and content; do not put an unrelated blue glow behind a dark focal asset just because it is prominent.
+
+Prefer a localized light field that fades into the page behind the focal visual. Do not place the subject inside a large, opaque gradient card unless that card is an intentional surface with its own content, controls and material logic.
 
 Define a mobile fallback separately. On narrow screens, use a flat or low-chroma surface, move the light source behind the focal edge, or remove the gradient. Do not carry a wide desktop glow unchanged into a phone layout.
 

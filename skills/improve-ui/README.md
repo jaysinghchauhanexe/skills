@@ -1,10 +1,10 @@
 # improve-ui
 
-Improve an existing web interface's visual polish, usability and consistency while preserving its product intent and design system.
+Improve any existing website or interface's visual polish, usability and consistency while preserving its site intent and design system.
 
 ## When to use it
 
-Use this skill when reviewing or improving an existing web page, component or product surface. It helps an agent prioritize changes across:
+Use this skill when reviewing or improving any existing website, page, section, component or product surface. It applies to marketing, editorial, portfolio, ecommerce, documentation, dashboards, utilities, forms and workflows. It helps an agent prioritize changes across:
 
 - visual hierarchy and primary actions
 - layout, alignment and responsive behavior
@@ -55,17 +55,20 @@ For the exact workflow, prohibitions and finish gate, use [`SKILL.md`](SKILL.md)
 - Do define motion as a trigger, property, duration, easing curve and result; provide a reduced-motion path.
 - Do research typography and gradients as systems: assign type roles, balance headings, give gradients a material or spatial job, and define mobile fallbacks.
 - Do choose typography deliberately: pair a characterful headline face with a quiet body/UI face or use one family with a demonstrated range; define the scale, weights and spacing.
-- Do use real product artifacts or believable fake UI; do not use a tilted black phone, smooth blue glow or default pill CTA as a substitute for art direction.
+- Do use real subject matter, media or believable fake UI when the page needs a visual artifact; do not use a tilted black phone, smooth blue glow or default pill CTA as a substitute for art direction.
+- Do integrate the hero or opening visual with the page composition and add a concise proof/detail row when real supporting facts exist.
 - Do transition borders, surfaces and shadows between component states; do not change them instantaneously.
 - Do use quiet default borders and reserve bright borders for focus, selected or active states.
-- Do use a wider container for software/product marketing pages when the product visual or grid needs it, while keeping text measures readable.
+- Do use a wider container for visual or content-rich pages when the focal media or grid needs it, while keeping text measures readable.
 - Do study two to four current references, including Mobbin for product flows, and borrow structure or interaction—not branding or exact layouts.
 - Do verify applicable viewports and reachable states.
 - Do report what was checked and use `GATE: PASS`, `GATE: OPEN` or `GATE: ERROR`.
+- For a component or section, apply the rules locally to its role, parent surface, sibling relationship, interaction states and narrowest supported width; do not force page-level hero patterns into it.
 - Do not invent product facts or use decorative dots, circles or marker shapes.
 - Do not ship a page that is only centered copy, buttons and a small screenshot when the product supports richer composition.
 - Do not stack trends, add motion without a trigger, or copy a reference site's identity.
 - Do not use smooth blue/purple/pink blur gradients, gradient text, generic heavy sans typography or device mockups by default.
+- Do not use a generic left-copy/right-visual hero, a focal asset trapped in a glowing rounded panel, or a CTA with no nearby site-specific proof when proof exists.
 - Do not use high-contrast borders on every card, tile or section, or force every page into a narrow 1120px container.
 - Do not add visual treatments without a clear task, state, relationship or content role.
 

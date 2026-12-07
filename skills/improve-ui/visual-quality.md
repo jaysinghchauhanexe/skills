@@ -1,6 +1,6 @@
 # Visual quality and composition
 
-Use this reference for hero sections, landing pages, dashboards and any surface where the interface feels technically correct but visually generic. The goal is a deliberate composition with clear hierarchy, not decoration for its own sake.
+Use this reference for heroes, landing pages, editorial pages, dashboards, ecommerce pages, documentation, sections and components where the interface feels technically correct but visually generic. The examples involving products, phones or dashboards are conditional; apply the underlying composition rules to the actual subject.
 
 ## Generated-look rejection test
 
@@ -13,8 +13,10 @@ Reject the result and revise it when three or more of these are true:
 - the grid changes border colors instantly between states;
 - every component has the same rounded rectangle grammar;
 - the page could be relabeled for another product without changing its composition.
+- the hero is a left-copy/right-phone split with no visual relationship between the copy, phone and CTA;
+- the hero has no supporting proof, workflow detail or product-specific signal near the primary action when one is available.
 
-Fix the largest failure in this order: type and message, product artifact, composition, surface material, state transitions, then decorative polish.
+Fix the largest failure in this order: type and message, focal subject, composition, surface material, state transitions, then decorative polish.
 
 ## Anti-slop composition test
 
@@ -27,8 +29,8 @@ At first glance, identify the subject, the next action and the reason to trust i
 - Use one page container contract for the hero, bento sections, proof, FAQ and CTA unless a narrower reading measure is intentional.
 - Use one type system, one radius family, one border hierarchy and one surface ladder across the page.
 - Reuse the same control geometry and state transitions across all sections. Do not restyle a button, tab or card because it appears in a different section.
-- Let software/product marketing pages use a wide container when the product artifact, grid or data visualization needs it. Keep text blocks constrained inside that container.
-- Reject the page when a section looks like it came from a different template, when borders are brighter than the content, or when large desktop margins make the product visual feel undersized.
+- Let visual or content-rich pages use a wide container when the focal artifact, grid, artwork or data visualization needs it. Keep text blocks constrained inside that container.
+- Reject the page when a section looks like it came from a different template, when borders are brighter than the content, or when large desktop margins make the focal visual feel undersized.
 
 ## Start with composition
 
@@ -45,17 +47,19 @@ Treat the homepage as one continuous visual journey rather than a stack of indep
 
 If a screenshot, phone mockup or card is low width, place it in a deliberate visual column inside the shared grid. Do not shrink the entire section to the asset's width. A wide section with a controlled visual column gives the eye a clear path and prevents the page from feeling like unrelated blocks.
 
-The hero product visual is usually the strongest conversion asset on a product homepage. Give it enough scale to sell the product: on wide screens, let the media occupy roughly 40–55% of the hero composition or reach a meaningful viewport height, subject to the asset's aspect ratio and the copy's readability. A phone mockup should be large enough for its primary screen state and key controls to be recognizable without zooming. Do not reduce the hero image to a small thumbnail simply to preserve empty space or equal column widths.
+The hero visual is usually the strongest orientation asset on a homepage. Give it enough scale to establish the subject: on wide screens, let the media occupy a meaningful part of the composition or reach a readable viewport height, subject to its aspect ratio and the copy's readability. A phone mockup, artwork, chart or interface preview should be large enough for its important detail to be recognizable without zooming. Do not reduce the focal media to a small thumbnail simply to preserve empty space or equal column widths.
 
-Use the image's natural focal point to set the composition. Let the device, dashboard or product surface bleed toward the viewport edge, crop nonessential frame space, or overlap the hero background when that increases presence. Keep the core UI content sharp and visible; never let decorative framing occupy more space than the product itself. On mobile, move the visual below the copy but preserve a prominent scale and show the most persuasive state first.
+Use the image's natural focal point to set the composition. Let the device, artwork, chart, interface or subject surface bleed toward the viewport edge, crop nonessential frame space, or overlap the hero background when that increases presence. Keep the important content sharp and visible; never let decorative framing occupy more space than the subject itself. On mobile, move the visual below the copy but preserve a prominent scale and show the most informative state first.
 
-For an eye-catching but trustworthy homepage, make the hero prove the product immediately: pair a specific promise with a realistic product state, one clear primary action, and concise evidence such as a transaction result, security cue, customer proof or transparent pricing detail. Give the product visual enough scale to read; use cropping, edge bleed or an asymmetric column when that creates momentum. Avoid generic abstract blobs, empty device frames and collections of floating cards that make the product feel less credible. When a CTA, proof row or product card needs a symbol and no icon library exists, use a restrained custom inline SVG for a familiar action or state rather than a text glyph or decorative marker.
+For an eye-catching but trustworthy homepage, make the hero orient the visitor immediately: pair a specific promise with a believable focal subject, one clear primary action, and concise evidence such as a result, material detail, credential, process step, customer proof or transparent price. Give the focal visual enough scale to read; use cropping, edge bleed or an asymmetric column when that creates momentum. Avoid generic abstract blobs, empty device frames and collections of floating cards that make the page feel less credible. When a CTA, proof row or content block needs a symbol and no icon library exists, use a restrained custom inline SVG for a familiar action or state rather than a text glyph or decorative marker.
+
+Use the hero's supporting proof as part of the composition, not as an afterthought. Place two to four concise details below or beside the CTA, separated by spacing or quiet dividers. Each detail must explain a real workflow, input, result or capability. Keep the row visually subordinate to the promise and product visual.
 
 If the brand language supports Liquid Glass or glassmorphism, use one or two translucent focal surfaces to create depth around the product preview or navigation. Keep the core message, CTA and proof on a stable readable surface; do not turn the whole page into a blurred stack of cards. The effect should make the product feel more dimensional and trustworthy, not obscure the interface.
 
 Prefer a composed split layout over two unrelated columns. On wide screens, give the copy and visual different but intentional widths, align them on a meaningful vertical axis, and let the visual extend toward the edge when that creates momentum. Do not leave a large empty half of the hero unless the emptiness is an intentional brand treatment.
 
-For a product hero, the product preview should prove the promise. Use realistic content hierarchy, a focal state and one or two supporting details. Avoid a generic empty rectangle, a screenshot that is too small to read, or several floating cards competing for attention. If the product preview cannot be recognized at the first viewport, increase its rendered size or simplify the surrounding composition before adding decoration.
+For a subject-led hero, the focal visual should support the page promise. Use realistic content hierarchy, a clear focal state and one or two supporting details. Avoid a generic empty rectangle, media that is too small to read, or several floating cards competing for attention. If the subject cannot be recognized at the first viewport, increase its rendered size or simplify the surrounding composition before adding decoration.
 
 ## Build a surface ladder
 

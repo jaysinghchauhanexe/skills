@@ -178,7 +178,9 @@ Match the image radius to its containing surface and use `object-fit` intentiona
 
 Use a hero background to establish the opening context, not to overpower the headline. Keep the content container aligned with the rest of the page.
 
-When the hero contains a product image, device mockup or dashboard preview, size the media as a focal surface rather than a decorative accent. Preserve enough rendered scale for the primary interface state to be legible, crop excess frame space, and allow intentional edge bleed when it improves presence. Do not let a narrow asset force the entire hero into a small composition; control the asset inside the shared hero grid.
+When the hero contains a focal image, device mockup, artwork, chart or interface preview, size the media as a focal surface rather than a decorative accent. Preserve enough rendered scale for the important content to be legible, crop excess frame space, and allow intentional edge bleed when it improves presence. Do not let a narrow asset force the entire hero into a small composition; control the asset inside the shared hero grid.
+
+Integrate the focal visual with the page composition. Let it overlap a section edge, share a background field, extend beyond a container edge or align with the copy's baseline when that creates a clear relationship. Do not put the visual in a generic rounded panel simply because the asset needs a background. The panel must either show a real subject surface or be removed.
 
 ```css
 .hero {
