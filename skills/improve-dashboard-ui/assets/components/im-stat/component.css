@@ -1,0 +1,34 @@
+/*
+  im-stat — a KPI card: small muted label, one large tabular number, one line of
+  context, and a tinted icon chip in the corner. Four of these make the KPI row;
+  every card in the row is the same height because the grid stretches them.
+  Link after dashboard.css.
+*/
+.im-kpi {
+  background: var(--im-surface);
+  border: 1px solid var(--im-line);
+  border-radius: var(--im-r-card);
+  padding: var(--im-pad);
+  min-width: 0;
+  display: flex; flex-direction: column; gap: var(--im-s2);
+}
+.im-kpi__top { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--im-s3); }
+.im-kpi__label { font: 500 var(--im-t-small)/1.3 var(--im-font); color: var(--im-muted); padding-top: 6px; }
+.im-kpi__chip {
+  display: grid; place-items: center; flex: none;
+  width: 36px; height: 36px; border-radius: var(--im-r-chip);
+  background: var(--im-accent-tint); color: var(--im-accent-strong);
+}
+.im-kpi__chip svg { width: 18px; height: 18px; }
+.im-kpi__chip--ok   { background: color-mix(in oklab, var(--im-ok) 14%, var(--im-surface)); color: var(--im-ok); }
+.im-kpi__chip--warn { background: color-mix(in oklab, var(--im-warn) 16%, var(--im-surface)); color: var(--im-warn); }
+.im-kpi__chip--bad  { background: color-mix(in oklab, var(--im-bad) 13%, var(--im-surface)); color: var(--im-bad); }
+.im-kpi__chip--info { background: color-mix(in oklab, var(--im-info) 14%, var(--im-surface)); color: var(--im-info); }
+.im-kpi__value {
+  font: 600 var(--im-t-value)/1.1 var(--im-font);
+  letter-spacing: -0.02em; font-variant-numeric: tabular-nums;
+}
+.im-kpi__context { font-size: var(--im-t-small); color: var(--im-muted); display: flex; align-items: center; gap: var(--im-s2); }
+.im-kpi__delta { font-weight: 500; color: var(--im-ok); }
+.im-kpi__delta--down { color: var(--im-bad); }
+.im-kpi__delta svg { width: 14px; height: 14px; display: inline-block; vertical-align: -2px; }

@@ -1,0 +1,14 @@
+{
+  "id": "im-stat",
+  "name": "KPI card",
+  "for": "The row of headline metrics at the top of a dashboard: one current value, its context, and a quiet delta.",
+  "how": "Label top-left in muted 13px, tinted icon chip top-right, large tabular value, one context line. Four per row on a 12-column grid, equal heights by grid stretch. The delta is computed from the values beside it, not invented.",
+  "rules": [
+    "One number per card. A card with two numbers is two cards or a table row.",
+    "The context line names its comparison and period ('vs last quarter', 'in escrow now').",
+    "The icon chip is decorative: aria-hidden, tint follows the metric's meaning, not a rainbow per card.",
+    "Never a count-up animation; the real value shows at once.",
+    "Invented figures are placeholders: list them in the report, never present them as fetched data."
+  ],
+  "a11y": "A plain article with real text; the delta's direction is in the words and arrow shape, not colour alone."
+}

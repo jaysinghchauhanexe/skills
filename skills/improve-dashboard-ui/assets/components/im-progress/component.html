@@ -1,0 +1,10 @@
+<!-- im-progress: label and exact share in words, bar underneath.
+     The native <progress> carries the value; the fill div is the painting of it. -->
+<div class="im-progress">
+  <div class="im-progress__head">
+    <span class="im-progress__label">Storage used</span>
+    <span class="im-progress__value">68% of 50 GB</span>
+  </div>
+  <div class="im-progress__track" aria-hidden="true"><div class="im-progress__fill" style="width:68%"></div></div>
+  <progress max="100" value="68">68%</progress>
+</div>

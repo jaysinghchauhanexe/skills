@@ -1,0 +1,12 @@
+{
+  "id": "im-search",
+  "name": "Search",
+  "for": "Filtering the table or list on the same screen: header search fields and in-card filters.",
+  "how": "A plain 40px field with a 16px icon and a clear button that appears only with text. component.js adds combobox filtering over the options in the markup. Nothing glows on focus; the shared focus ring is the signal.",
+  "rules": [
+    "The placeholder names what can be searched ('Search address, agent, MLS...'), not the product.",
+    "Search filters what is on the screen; a global jump-to-anywhere palette is a product feature, not a styled input.",
+    "Matches show a secondary identifier so two similar names stay distinguishable."
+  ],
+  "a11y": "Combobox with listbox, aria-activedescendant, Enter to choose, Escape to clear; labelled by aria-label or a visible label."
+}

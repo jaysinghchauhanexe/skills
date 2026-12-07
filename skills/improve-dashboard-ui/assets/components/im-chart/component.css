@@ -1,0 +1,29 @@
+/*
+  im-chart — one metric over time: a 2.5px accent line over a fading accent wash,
+  no gridlines but the baseline, month labels under the plot. The values are real
+  numbers; the SVG paths are drawn from them, and a hidden table repeats them.
+  Link after dashboard.css.
+*/
+.im-chart { position: relative; margin: 0; }
+.im-chart svg { width: 100%; height: auto; display: block; }
+.im-chart__line { fill: none; stroke: var(--im-accent-strong); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+/* gradient stops must live in CSS: stop-color as an XML attribute cannot use var() */
+.im-chart__stop-a { stop-color: var(--im-accent); stop-opacity: .26; }
+.im-chart__stop-b { stop-color: var(--im-accent); stop-opacity: .02; }
+.im-chart__area { stroke: none; } /* fill comes from the gradient in the markup */
+.im-chart__dot { fill: var(--im-surface); stroke: var(--im-accent-strong); stroke-width: 2.5; r: 5; }
+.im-chart__axis { font: 500 12px var(--im-font); fill: var(--im-faint); }
+.im-chart__base { stroke: var(--im-line-2); stroke-width: 1; }
+.im-chart__tooltip {
+  position: absolute; transform: translate(-50%, -130%);
+  padding: 6px 10px; border-radius: 8px;
+  background: var(--im-ink); color: var(--im-surface);
+  font: 500 12.5px/1.2 var(--im-font); white-space: nowrap; pointer-events: none;
+}
+.im-chart__live, .im-chart__table {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+.im-chart:focus-visible { outline: 2px solid var(--im-accent); outline-offset: 4px; }
+/* on a phone the scaled SVG labels would collide: show every other one */
+@media (max-width: 560px) { .im-chart svg text:nth-of-type(even) { display: none; } }

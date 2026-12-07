@@ -2,7 +2,7 @@
 
 This is the single source of guidance for agents working in this repository. It is a public collection of reusable skills for product interfaces, with each installable skill living in its own directory under `skills/`.
 
-The collection ships through `npx skills add jaysinghchauhanexe/skills`. The current skill is `improve-ui`, which helps agents improve an existing web interface's visual polish, usability, consistency and accessibility while preserving the target project's intent and design system.
+The collection ships through `npx skills add jaysinghchauhanexe/skills`. The current skills are `improve-ui`, which helps agents improve an existing web interface's visual polish, usability, consistency and accessibility while preserving the target project's intent and design system, and `improve-dashboard-ui`, which owns dashboard-specific guidance (tinted-ground bento system, `im-` components, data surfaces and its finish gate).
 
 ## Before you finish
 
@@ -19,7 +19,7 @@ There is currently no repository-local lint command. If a validator is available
 
 ## One rule, one skill
 
-Keep each rule with the skill that owns it. `improve-ui` owns its interface-improvement guidance and links to focused references for icons, buttons, typography, colors, gradients, spacing, surfaces, visual quality, badges and severity reporting.
+Keep each rule with the skill that owns it. `improve-ui` owns its interface-improvement guidance and links to focused references for icons, buttons, typography, colors, gradients, spacing, surfaces, visual quality, badges and severity reporting. `improve-dashboard-ui` owns the dashboard system, layout, data surfaces and gate; do not copy its rules into `improve-ui` — link or name the skill instead.
 
 Do not copy a reference's full guidance into `SKILL.md` or into another skill. Link to the relevant file at the point where the guidance is needed. If a future skill needs a rule already owned by `improve-ui`, name the related skill or reference instead of creating a conflicting duplicate.
 

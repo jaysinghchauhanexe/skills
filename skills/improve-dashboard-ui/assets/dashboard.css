@@ -1,0 +1,203 @@
+/*
+  improve-dashboard-ui — the dashboard shell and tokens. Link this first, then the
+  component stylesheets the page uses (assets/components/im-button/component.css and peers).
+  One system per dashboard: these tokens, the im-* components, and the product's own
+  components adapted to them. Do not add a second spacing, radius or button grammar.
+*/
+
+/* ---------------------------------------------------------------- tokens */
+:root {
+  /* surfaces: a tinted ground, pale raised cards, one step between them.
+     The ground carries the accent's hue at low saturation (sage grey under a green
+     accent, warm grey under a coral one); it is never pure white on a light theme. */
+  --im-bg: #f2f3f0;
+  --im-surface: #ffffff;
+  --im-surface-2: #f6f7f4;            /* inset rows, sidebar active state on white */
+  --im-ink: #191c19;
+  --im-muted: #6c7268;
+  --im-faint: #9aa091;
+  --im-line: color-mix(in oklab, var(--im-ink) 8%, transparent);
+  --im-line-2: color-mix(in oklab, var(--im-ink) 16%, transparent);
+
+  /* one accent family: strong for the primary action and the main data series,
+     tint for chips and fills, pale for a comparison series. Set these three and
+     every component follows. Semantic colours are steps of the same family. */
+  --im-accent: #527a5e;
+  --im-accent-strong: #3d6448;
+  --im-accent-tint: color-mix(in oklab, var(--im-accent) 13%, var(--im-surface));
+  --im-accent-pale: color-mix(in oklab, var(--im-accent) 34%, var(--im-surface));
+  --im-ok: #35855a;
+  --im-warn: #b07a28;
+  --im-bad: #c0453e;
+  --im-info: #4a6fa5;
+
+  /* radius family: large cards, medium controls, pill badges. One family per page. */
+  --im-r-card: 24px;
+  --im-r-panel: 16px;
+  --im-r-control: 12px;
+  --im-r-chip: 10px;
+  --im-r-pill: 999px;
+
+  /* spacing: one 4pt scale. Card padding and the grid gutter are tokens, not per-card values. */
+  --im-s1: 4px;  --im-s2: 8px;  --im-s3: 12px; --im-s4: 16px;
+  --im-s5: 20px; --im-s6: 24px; --im-s7: 32px; --im-s8: 40px;
+  --im-pad: 20px;        /* card padding */
+  --im-gap: 16px;        /* grid gutter, both axes */
+  --im-page-pad: 24px;   /* main column padding */
+
+  /* type: one sans. Labels small and muted, numbers large but not loud. */
+  --im-font: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --im-t-title: 24px;    /* page title */
+  --im-t-card: 15px;     /* card heading */
+  --im-t-value: 28px;    /* KPI value */
+  --im-t-body: 14px;
+  --im-t-small: 13px;
+  --im-t-label: 12.5px;
+
+  --im-side-w: 256px;
+  --im-ease: cubic-bezier(.2, .8, .2, 1);
+  --im-dur: 160ms;
+}
+@media (min-width: 1280px) { :root { --im-pad: 24px; --im-gap: 20px; --im-page-pad: 28px; } }
+@media (max-width: 767px)  { :root { --im-pad: 16px; --im-gap: 12px; --im-page-pad: 16px; --im-t-title: 21px; --im-t-value: 24px; } }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --im-bg: #141613; --im-surface: #1e211e; --im-surface-2: #262a26;
+    --im-ink: #eceee9; --im-muted: #a3a89e; --im-faint: #767c72;
+    --im-accent: #8fb598; --im-accent-strong: #a8c8ae;
+  }
+}
+
+/* ---------------------------------------------------------------- base */
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--im-bg); color: var(--im-ink);
+  font: 400 var(--im-t-body)/1.45 var(--im-font);
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+h1, h2, h3, p, ul, ol, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+a { color: inherit; text-decoration: none; }
+button, input, select { font: inherit; color: inherit; }
+svg { display: block; }
+:focus-visible { outline: 2px solid var(--im-accent); outline-offset: 2px; border-radius: 4px; }
+.num { font-variant-numeric: tabular-nums; }
+
+/* ---------------------------------------------------------------- shell: sidebar + main
+   The sidebar sits on the page ground (no hard border, no separate filled rail);
+   the active item is one white pill. Main is the content column. */
+.im-shell { display: grid; grid-template-columns: var(--im-side-w) minmax(0, 1fr); min-height: 100vh; }
+.im-side {
+  display: flex; flex-direction: column; gap: var(--im-s6);
+  padding: var(--im-s6) var(--im-s3);
+  position: sticky; top: 0; height: 100vh;
+}
+.im-brand { display: flex; align-items: center; gap: var(--im-s3); padding: 0 var(--im-s3); }
+.im-brand__mark {
+  display: grid; place-items: center; flex: none;
+  width: 36px; height: 36px; border-radius: var(--im-r-chip);
+  background: var(--im-accent-strong); color: #fff;
+  font: 600 15px/1 var(--im-font);
+}
+.im-brand__name { font: 600 15px/1.2 var(--im-font); letter-spacing: -0.01em; }
+.im-brand__sub { font-size: var(--im-t-label); color: var(--im-muted); }
+.im-nav { display: grid; gap: var(--im-s1); }
+.im-nav__link {
+  display: flex; align-items: center; gap: var(--im-s3);
+  min-height: 40px; padding: 0 var(--im-s3);
+  border-radius: var(--im-r-control);
+  font: 500 var(--im-t-body)/1 var(--im-font); color: var(--im-muted);
+}
+.im-nav__link svg { flex: none; width: 18px; height: 18px; }
+.im-nav__link:hover { color: var(--im-ink); background: var(--im-surface-2); }
+.im-nav__link[aria-current="page"] { background: var(--im-surface); color: var(--im-ink); box-shadow: 0 1px 2px rgb(20 24 20 / .05); }
+.im-side__foot { margin-top: auto; padding: var(--im-s4) var(--im-s3) 0; font-size: var(--im-t-label); color: var(--im-faint); }
+
+.im-main { min-width: 0; padding: var(--im-page-pad); display: flex; flex-direction: column; gap: var(--im-gap); }
+
+/* page header: title and context left, scope controls and actions right.
+   Every control in the right group is 40px tall and sits on one baseline row. */
+.im-head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--im-s5); flex-wrap: wrap; }
+.im-head h1 { font: 600 var(--im-t-title)/1.15 var(--im-font); letter-spacing: -0.02em; }
+.im-head p { margin-top: var(--im-s1); font-size: var(--im-t-small); color: var(--im-muted); }
+.im-head__actions { display: flex; align-items: center; gap: var(--im-s2); flex-wrap: wrap; }
+
+/* ---------------------------------------------------------------- bento grid
+   One gutter, both axes. Cards span 12 columns on wide screens; rows share one
+   height because grid items stretch. Collapse spans whole, never squashed. */
+.im-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--im-gap); }
+.im-span-3 { grid-column: span 3; } .im-span-4 { grid-column: span 4; } .im-span-5 { grid-column: span 5; }
+.im-span-6 { grid-column: span 6; } .im-span-7 { grid-column: span 7; }
+.im-span-8 { grid-column: span 8; } .im-span-12 { grid-column: span 12; }
+@media (max-width: 1100px) {
+  .im-span-3, .im-span-4, .im-span-5, .im-span-6, .im-span-7, .im-span-8 { grid-column: span 6; }
+}
+@media (max-width: 767px) {
+  .im-shell { grid-template-columns: 1fr; }
+  .im-side { position: static; height: auto; padding: var(--im-s4) var(--im-page-pad) 0; }
+  .im-nav { display: flex; flex-wrap: wrap; }
+  .im-side__foot { display: none; }
+  .im-grid > * { grid-column: span 12; }
+}
+
+/* ---------------------------------------------------------------- card */
+.im-card {
+  background: var(--im-surface);
+  border: 1px solid var(--im-line);
+  border-radius: var(--im-r-card);
+  padding: var(--im-pad);
+  min-width: 0;
+  display: flex; flex-direction: column; gap: var(--im-s4);
+}
+.im-card__head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--im-s4); }
+.im-card__head h2, .im-card__head h3 { font: 600 var(--im-t-card)/1.3 var(--im-font); letter-spacing: -0.01em; }
+.im-card__head p { margin-top: 2px; font-size: var(--im-t-small); color: var(--im-muted); }
+.im-card__tools { display: flex; align-items: center; gap: var(--im-s2); flex: none; }
+/* the one focal exception: a dark surface for the single most important metric.
+   At most one per view; everything else stays pale. */
+.im-card--dark { background: #1c201c; border-color: transparent; color: #f2f4f0; }
+.im-card--dark .im-card__head p { color: #a9b2a4; }
+.im-card--dark .muted { color: #a9b2a4; }
+
+/* icon-only tool button (card overflow, expand): fixed box, glyph centred by the grid */
+.im-iconbtn {
+  display: grid; place-items: center; flex: none;
+  width: 32px; height: 32px; padding: 0;
+  border: 1px solid transparent; border-radius: var(--im-r-chip);
+  background: transparent; color: var(--im-muted); cursor: pointer;
+}
+.im-iconbtn svg { width: 16px; height: 16px; }
+.im-iconbtn:hover { background: var(--im-surface-2); color: var(--im-ink); }
+
+/* ---------------------------------------------------------------- badge (status pill)
+   Tint fill, strong text, one height, symmetric padding — the same even-spacing
+   rule as buttons. Meaning is in the words, never colour alone. */
+.im-badge {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--im-s1);
+  height: 26px; padding: 0 11px; border-radius: var(--im-r-pill);
+  font: 500 var(--im-t-label)/1 var(--im-font); white-space: nowrap;
+  background: var(--im-surface-2); color: var(--im-muted);
+}
+.im-badge svg { flex: none; width: 13px; height: 13px; }
+.im-badge--ok   { background: color-mix(in oklab, var(--im-ok) 13%, var(--im-surface)); color: color-mix(in oklab, var(--im-ok) 78%, var(--im-ink)); }
+.im-badge--warn { background: color-mix(in oklab, var(--im-warn) 15%, var(--im-surface)); color: color-mix(in oklab, var(--im-warn) 80%, var(--im-ink)); }
+.im-badge--bad  { background: color-mix(in oklab, var(--im-bad) 12%, var(--im-surface)); color: color-mix(in oklab, var(--im-bad) 78%, var(--im-ink)); }
+.im-badge--info { background: color-mix(in oklab, var(--im-info) 13%, var(--im-surface)); color: color-mix(in oklab, var(--im-info) 80%, var(--im-ink)); }
+.im-badge--accent { background: var(--im-accent-tint); color: var(--im-accent-strong); }
+
+/* ---------------------------------------------------------------- table */
+.im-table { width: 100%; min-width: 680px; border-collapse: collapse; font-size: var(--im-t-body); }
+.im-table th {
+  text-align: left; font: 500 var(--im-t-small)/1.3 var(--im-font); color: var(--im-muted);
+  padding: 0 var(--im-s3) var(--im-s3); border-bottom: 1px solid var(--im-line);
+}
+.im-table td { padding: var(--im-s3); border-bottom: 1px solid var(--im-line); vertical-align: middle; }
+.im-table tbody tr:last-child td { border-bottom: 0; }
+.im-table .primary { font-weight: 500; }
+.im-table .secondary { display: block; font-size: var(--im-t-small); color: var(--im-muted); }
+.im-table .num-col { text-align: right; font-variant-numeric: tabular-nums; }
+.im-table-scroll { overflow-x: auto; margin: 0 calc(-1 * var(--im-pad)); padding: 0 var(--im-pad); }
+
+.muted { color: var(--im-muted); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

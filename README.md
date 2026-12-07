@@ -10,17 +10,17 @@ Improve an existing web interface's visual polish, usability and consistency whi
 
 Use this skill when an agent needs to review or improve a real interface across hierarchy, layout, typography, color, accessibility, responsive behavior and interaction states. It also includes guidance for avoiding decorative UI patterns that reduce clarity, such as meaningless dots and excessive surface decoration.
 
-The skill includes focused references for:
+### `improve-dashboard-ui`
 
-- buttons, badges and icons
-- colors, gradients and surfaces
-- spacing and typography
-- restrained, purposeful typography choices
-- minimal compositions with clear focal hierarchy
-- repeatable visual test cases for skill evaluation
-- visual composition and quality review
-- scroll-linked section choreography
-- severity, confidence and review reporting
+Design or improve dashboards with a modern minimal system — a tinted page ground, large-radius pale cards on one bento grid, one restrained accent family, pill status badges and evenly spaced controls — while preserving the product's information architecture, data and reachable actions.
+
+The skill ships only dashboard material: a token stylesheet and starter page (`assets/dashboard.css`, `assets/dashboard-starter.html`), eight `im-` components (button, KPI stat, area chart, bars, tabs, search, progress, avatar), real-icon support, and a screenshot script for verification. Its references cover:
+
+- the dashboard system: surfaces, accent steps, the spacing scale and the even-spacing button contract
+- bento layout, sidebar anatomy and responsive collapse
+- data surfaces: KPI cards, charts, tables, badges and number-consistency rules
+- state-only motion (no scroll choreography, no animated counters)
+- a finish gate with measurable alignment checks (button padding parity, icon centring, gutter uniformity)
 
 ## Install
 
@@ -36,6 +36,12 @@ To install only this skill:
 npx skills add jaysinghchauhanexe/skills --skill improve-ui
 ```
 
+To install the dashboard skill:
+
+```bash
+npx skills add jaysinghchauhanexe/skills --skill improve-dashboard-ui
+```
+
 ## Repository structure
 
 ```text
@@ -43,10 +49,16 @@ npx skills add jaysinghchauhanexe/skills --skill improve-ui
 ├── AGENTS.md
 ├── README.md
 └── skills/
-    └── improve-ui/
+    ├── improve-ui/
+    │   ├── SKILL.md
+    │   ├── agents/openai.yaml
+    │   └── *.md                 # focused design references
+    └── improve-dashboard-ui/
         ├── SKILL.md
         ├── agents/openai.yaml
-        └── *.md                 # focused design references
+        ├── references/          # dashboard system, layout, data, motion, gate, icons
+        ├── assets/              # dashboard.css, starter, im-* components, icons
+        └── scripts/             # shoot.mjs (screenshots), icons.mjs (icon fetching)
 ```
 
 Each installable skill lives in `skills/<skill-name>/` and must contain a `SKILL.md` entry point. Supporting references should stay inside the skill directory and be linked from `SKILL.md` when they are needed for a particular task.

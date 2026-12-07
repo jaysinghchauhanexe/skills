@@ -1,0 +1,28 @@
+/*
+  im-tabs — a segmented tab bar: one pale track, the active segment a white pill.
+  The active state is a class swap, not a sliding light. Pair with component.js
+  for the ARIA tabs pattern (roving tabindex, arrow keys).
+  Link after dashboard.css.
+*/
+.im-tabs {
+  display: inline-flex; align-items: center; gap: 2px;
+  padding: 3px;
+  background: var(--im-surface-2);
+  border-radius: var(--im-r-pill);
+}
+.im-tab {
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--im-s2);
+  height: 30px; padding: 0 14px;
+  border: 0; border-radius: var(--im-r-pill);
+  background: transparent; color: var(--im-muted);
+  font: 500 var(--im-t-small)/1 var(--im-font); white-space: nowrap; cursor: pointer;
+}
+.im-tab svg { flex: none; width: 15px; height: 15px; }
+.im-tab:hover { color: var(--im-ink); }
+.im-tab[aria-selected="true"] {
+  background: var(--im-surface); color: var(--im-ink);
+  box-shadow: 0 1px 2px rgb(20 24 20 / .07);
+}
+@media (max-width: 767px) {
+  .im-tabs { display: flex; overflow-x: auto; max-width: 100%; }
+}

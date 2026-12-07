@@ -1,0 +1,13 @@
+{
+  "id": "im-bars",
+  "name": "Bar chart",
+  "for": "Comparing the same metric across periods: months, channels, categories.",
+  "how": "Pale accent bars with rounded tops on a zero baseline; the latest period in the strong accent. Hover or focus shows the exact value; a hidden table repeats every figure. The subtitle states the axis maximum the --h shares are computed from.",
+  "rules": [
+    "Bars start at zero, always. The axis maximum is stated in the card subtitle and --h is value/maximum, recomputed when data changes.",
+    "More than 16 bars is a table, not a chart.",
+    "The latest bar is marked by colour plus the header figure naming its period — never by veiling the others.",
+    "No grain, gloss or pattern inside the bars, and no motion in them."
+  ],
+  "a11y": "Each bar is focusable with a spoken value; the plot carries a summary; a hidden table holds all values. Reduced motion changes nothing."
+}

@@ -1,0 +1,20 @@
+<!-- im-button: one primary per view, secondary beside it, small for table rows.
+     Icon + label: the 16px svg, then the label text node. No wrappers, no margins. -->
+<div class="im-btn-row">
+  <button class="im-btn im-btn--secondary" type="button">
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.8 7.2 8 10.4l3.2-3.2M2.5 13.5h11"/></svg>
+    Export
+  </button>
+  <button class="im-btn im-btn--primary" type="button">
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>
+    Add listing
+  </button>
+</div>
+
+<!-- small, for table row actions -->
+<button class="im-btn im-btn--secondary im-btn--sm" type="button">View</button>
+
+<!-- icon only: always an aria-label -->
+<button class="im-btn im-btn--secondary im-btn--icon" type="button" aria-label="More actions">
+  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><circle cx="3" cy="8" r="1.4"/><circle cx="8" cy="8" r="1.4"/><circle cx="13" cy="8" r="1.4"/></svg>
+</button>

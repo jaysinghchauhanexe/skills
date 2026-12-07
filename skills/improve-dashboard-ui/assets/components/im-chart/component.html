@@ -1,0 +1,35 @@
+<!-- im-chart: draw the two paths from the same numbers listed in the hidden
+     table (viewBox 560x210, plot from x=8..552, baseline y=178, labels at y=200).
+     data-points feeds the reader in component.js; keep it in sync with the paths. -->
+<figure class="im-chart" tabindex="0" role="img"
+        aria-label="Closed volume by month, in millions of dollars. August is the highest so far at 7.8."
+        data-points='[{"label":"Jul","value":"6.2"},{"label":"Aug","value":"7.8"},{"label":"Sep","value":"7.1"},{"label":"Oct","value":"9.0"},{"label":"Nov","value":"8.6"},{"label":"Dec","value":"10.4"}]'
+        data-unit="M dollars">
+  <svg viewBox="0 0 560 210" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="imChartFill" x1="0" y1="0" x2="0" y2="1">
+        <stop class="im-chart__stop-a" offset="0"/>
+        <stop class="im-chart__stop-b" offset="1"/>
+      </linearGradient>
+    </defs>
+    <path class="im-chart__area" fill="url(#imChartFill)" d="M8 128 L116 92 L225 108 L334 66 L443 76 L552 34 L552 178 L8 178 Z"/>
+    <path class="im-chart__line" d="M8 128 L116 92 L225 108 L334 66 L443 76 L552 34"/>
+    <line class="im-chart__base" x1="8" y1="178" x2="552" y2="178"/>
+    <circle class="im-chart__dot" cx="552" cy="34" r="5"/>
+    <text class="im-chart__axis" x="8" y="200">Jul</text>
+    <text class="im-chart__axis" x="116" y="200">Aug</text>
+    <text class="im-chart__axis" x="225" y="200">Sep</text>
+    <text class="im-chart__axis" x="334" y="200">Oct</text>
+    <text class="im-chart__axis" x="443" y="200">Nov</text>
+    <text class="im-chart__axis" x="540" y="200">Dec</text>
+  </svg>
+  <span class="im-chart__tooltip" hidden></span>
+  <span class="im-chart__live" role="status" aria-live="polite"></span>
+  <table class="im-chart__table">
+    <caption>Closed volume by month, millions of dollars</caption>
+    <tr><th>Month</th><th>Value</th></tr>
+    <tr><td>Jul</td><td>6.2</td></tr><tr><td>Aug</td><td>7.8</td></tr>
+    <tr><td>Sep</td><td>7.1</td></tr><tr><td>Oct</td><td>9.0</td></tr>
+    <tr><td>Nov</td><td>8.6</td></tr><tr><td>Dec</td><td>10.4</td></tr>
+  </table>
+</figure>

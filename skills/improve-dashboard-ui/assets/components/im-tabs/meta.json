@@ -1,0 +1,12 @@
+{
+  "id": "im-tabs",
+  "name": "Tabs",
+  "for": "Filtering one surface (table statuses, chart ranges) where the choices are peers and the active one is always visible.",
+  "how": "A pale pill track; the selected segment is a white pill with a hairline shadow. State swaps by class only. component.js implements roving tabindex and arrow keys.",
+  "rules": [
+    "Tabs filter the surface they sit on; they never navigate to another page (that is the sidebar's job).",
+    "Labels are short nouns; counts belong in the table caption, not squeezed into the tab.",
+    "One sliding 'always moving' indicator is a marketing gesture: here the pill simply moves when the user chooses."
+  ],
+  "a11y": "ARIA tabs: tablist/tab/tabpanel, aria-selected, arrow/Home/End keys, a focusable panel."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "im-button",
+  "name": "Button",
+  "for": "Every dashboard action: the one primary per view, quiet secondaries, small row actions in tables, icon-only tools.",
+  "how": "Flat solid fills from the accent family. Flex centring owns all alignment: 8px gap between icon and label, one symmetric inline-padding token (18px, 14px small), line-height 1 in a fixed height, 16px icons as flex-none blocks. No effect fill, no glow, no hover animation beyond a colour step.",
+  "rules": [
+    "One primary button per view; secondaries are white with a hairline border.",
+    "Left padding equals right padding; icon and label share the 8px gap token. Nothing is spaced with margins or per-button padding.",
+    "All buttons in a row use the same size class, so their heights match by construction.",
+    "Icon-only buttons are fixed squares and always carry an aria-label.",
+    "Labels are short verbs: Export, Add listing, Save changes. One or two words where the object is obvious."
+  ],
+  "a11y": "Real buttons and links, visible focus ring from dashboard.css, 40px targets (36px small), disabled state reduced and inert."
+}

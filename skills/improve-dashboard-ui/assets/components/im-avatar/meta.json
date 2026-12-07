@@ -1,0 +1,12 @@
+{
+  "id": "im-avatar",
+  "name": "Avatar",
+  "for": "People in tables, activity lists and assignment rows: initials now, the person's real photo when the product has one.",
+  "how": "Tinted circle with two-letter initials; stacks overlap by a fixed -8px with a surface-coloured edge. Sizes 28/36/44 share one shape.",
+  "rules": [
+    "Real initials or the person's own photo. Never stock faces, never a generic person glyph where a name exists.",
+    "A stack names its people in text (aria-label or visible caption); '+3' alone is not a name.",
+    "Presence is stated in words or a badge (Online, Away) beside the name, never a glowing ring pretending to be data."
+  ],
+  "a11y": "Decorative initials are aria-hidden behind a labelled stack or the person's name in text."
+}

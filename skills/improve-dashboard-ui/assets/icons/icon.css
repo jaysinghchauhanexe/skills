@@ -1,0 +1,17 @@
+/*
+  improve-dashboard-ui — how a fetched icon sits on a dashboard. Link after dashboard.css.
+  Markup comes from `node scripts/icons.mjs fetch ... --out assets/icons`: a colour icon is an
+  <img class="ic ic-24">, a glyph (ui:) or any --mono icon is an inline
+  <svg class="ic ic-svg ic-24"> in the text colour. Sizes: ic-16 ic-20 ic-24 ic-32 ic-40 ic-48.
+  Dashboard UI icons (nav, buttons, KPI chips) are inline SVG in the components themselves;
+  this file styles the fetched brand/file marks.
+*/
+.ic { --ic-s: 24px; display: inline-block; flex: none; height: var(--ic-s); width: auto; max-width: none; vertical-align: middle; object-fit: contain; }
+.ic-16 { --ic-s: 16px; } .ic-20 { --ic-s: 20px; } .ic-24 { --ic-s: 24px; }
+.ic-32 { --ic-s: 32px; } .ic-40 { --ic-s: 40px; } .ic-48 { --ic-s: 48px; }
+.ic-svg { width: var(--ic-s); }
+.ic-mask { width: var(--ic-s); background-color: currentColor; -webkit-mask-size: contain; mask-size: contain; -webkit-mask-position: center; mask-position: center; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+.ic-muted { color: var(--im-muted); }
+.ic-accent { color: var(--im-accent-strong); }
+/* a white plate behind a colour mark that would vanish on a tinted ground */
+.ic-plate { background: #fff; border-radius: 8px; padding: 4px; }

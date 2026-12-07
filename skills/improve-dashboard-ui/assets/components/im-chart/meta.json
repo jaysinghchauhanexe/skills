@@ -1,0 +1,13 @@
+{
+  "id": "im-chart",
+  "name": "Area chart",
+  "for": "One metric over time in a card: trend first, exact values on demand.",
+  "how": "A 2.5px strong-accent line over a fading accent wash, baseline only, month labels beneath. Pointer or arrow keys read each point into a tooltip and a polite live region; a hidden table carries every value. Drawn from the same numbers the table lists.",
+  "rules": [
+    "One series per chart. A second series needs a reason, a legend next to the data, and distinct labels — not a rainbow.",
+    "The fill stays inside the area and is still: no moving traces, no draw-in animation on load.",
+    "Start the axis at zero unless the chart is a line of rates where truncation is labelled on the axis itself.",
+    "Header names the metric, unit and period. Numbers in the chart, its header figure and its delta must agree."
+  ],
+  "a11y": "Focusable plot with a text summary, arrow/Home/End reading, hidden data table, reduced motion changes nothing (nothing moves)."
+}

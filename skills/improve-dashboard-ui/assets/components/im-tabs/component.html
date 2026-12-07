@@ -1,0 +1,7 @@
+<!-- im-tabs: filter a table or switch a card body. Wire with component.js. -->
+<div class="im-tabs" role="tablist" aria-label="Listings">
+  <button class="im-tab" role="tab" id="tab-all" aria-selected="false" aria-controls="panel-listings" tabindex="-1">All</button>
+  <button class="im-tab" role="tab" id="tab-active" aria-selected="true" aria-controls="panel-listings" tabindex="0">Active</button>
+  <button class="im-tab" role="tab" id="tab-soon" aria-selected="false" aria-controls="panel-listings" tabindex="-1">Closing soon</button>
+</div>
+<div role="tabpanel" id="panel-listings" aria-labelledby="tab-active" tabindex="0"><!-- the filtered table --></div>

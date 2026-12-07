@@ -1,0 +1,13 @@
+{
+  "id": "im-progress",
+  "name": "Progress bar",
+  "for": "A bounded share that matters: quota or capacity used, steps completed, a goal's completion.",
+  "how": "One 8px pill track in a pale accent tint, the strong accent as fill, the exact percentage as text. A visually hidden native progress element carries the value. No loop, no light travelling inside the bar.",
+  "rules": [
+    "The percentage is always written beside the bar; the bar never replaces the number.",
+    "Fill colour steps to warn/bad only at the thresholds the product defines, and the label says so in words.",
+    "A determinate task in motion uses a real progress element being updated by the app, not this static painting.",
+    "Never a page-load or scroll progress bar."
+  ],
+  "a11y": "Native progress with max/value and text fallback; fill colour is never the only signal."
+}

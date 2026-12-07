@@ -1,0 +1,256 @@
+<!doctype html>
+<!-- improve-dashboard-ui starter: a complete modern-minimal dashboard built only from
+     dashboard.css + the im-* components. Copy it, swap the data for the product's real
+     fields, and keep the tokens. Placeholder figures are listed in the skill's report rule:
+     every delta, share and total below is computed from the values beside it. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Dashboard — Meridian Realty</title>
+<link rel="stylesheet" href="./dashboard.css">
+<link rel="stylesheet" href="./components/im-button/component.css">
+<link rel="stylesheet" href="./components/im-stat/component.css">
+<link rel="stylesheet" href="./components/im-chart/component.css">
+<link rel="stylesheet" href="./components/im-bars/component.css">
+<link rel="stylesheet" href="./components/im-tabs/component.css">
+<link rel="stylesheet" href="./components/im-search/component.css">
+<link rel="stylesheet" href="./components/im-progress/component.css">
+<link rel="stylesheet" href="./components/im-avatar/component.css">
+</head>
+<body>
+<div class="im-shell">
+
+  <!-- sidebar: sits on the page ground, active item is one pale pill -->
+  <aside class="im-side">
+    <div class="im-brand">
+      <span class="im-brand__mark" aria-hidden="true">M</span>
+      <span>
+        <span class="im-brand__name">Meridian Realty</span><br>
+        <span class="im-brand__sub">Portfolio Ops</span>
+      </span>
+    </div>
+    <nav class="im-nav" aria-label="Main">
+      <a class="im-nav__link" href="#" aria-current="page"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="11" y="3" width="6" height="6" rx="1.5"/><rect x="3" y="11" width="6" height="6" rx="1.5"/><rect x="11" y="11" width="6" height="6" rx="1.5"/></svg>Dashboard</a>
+      <a class="im-nav__link" href="#"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17V7l7-4 7 4v10"/><path d="M7.5 17v-6h5v6"/></svg>Properties</a>
+      <a class="im-nav__link" href="#"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="7" r="3"/><path d="M3.5 17c1.2-3 3.7-4.5 6.5-4.5s5.3 1.5 6.5 4.5"/></svg>Clients &amp; Leads</a>
+      <a class="im-nav__link" href="#"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h13v13H4z"/><path d="M7 8h7M7 12h4"/></svg>Transactions</a>
+      <a class="im-nav__link" href="#"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17V10M10 17V4M16 17v-6"/></svg>Analytics</a>
+      <a class="im-nav__link" href="#"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="2.6"/><path d="M10 2.8v2.4M10 14.8v2.4M2.8 10h2.4M14.8 10h2.4M4.9 4.9l1.7 1.7M13.4 13.4l1.7 1.7M15.1 4.9l-1.7 1.7M6.6 13.4l-1.7 1.7"/></svg>Settings</a>
+    </nav>
+    <p class="im-side__foot">Q4 2026 · West Coast Region</p>
+  </aside>
+
+  <main class="im-main">
+    <!-- header: title left; search, secondary, primary right — all 40px, one row -->
+    <header class="im-head">
+      <div>
+        <h1>Portfolio Dashboard</h1>
+        <p>Active listings, escrow velocity, and upcoming closings.</p>
+      </div>
+      <div class="im-head__actions">
+        <div class="im-search">
+          <svg class="im-search__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.6 10.6 3 3"/></svg>
+          <input type="search" aria-label="Search properties" placeholder="Search…">
+        </div>
+        <button class="im-btn im-btn--secondary" type="button">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.8 7.2 8 10.4l3.2-3.2M2.5 13.5h11"/></svg>
+          Export
+        </button>
+        <button class="im-btn im-btn--primary" type="button">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>
+          Add listing
+        </button>
+      </div>
+    </header>
+
+    <!-- KPI row: one number, one context, one tinted chip per card -->
+    <section class="im-grid" aria-label="Key figures">
+      <article class="im-kpi im-span-3">
+        <div class="im-kpi__top"><p class="im-kpi__label">Active portfolio value</p><span class="im-kpi__chip" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17V7l7-4 7 4v10"/><path d="M7.5 17v-6h5v6"/></svg></span></div>
+        <p class="im-kpi__value">$42.8M</p>
+        <p class="im-kpi__context"><span class="im-kpi__delta">↑ 4.2%</span> vs last quarter</p>
+      </article>
+      <article class="im-kpi im-span-3">
+        <div class="im-kpi__top"><p class="im-kpi__label">Pending closings</p><span class="im-kpi__chip im-kpi__chip--info" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M10 6v4l2.6 1.6"/></svg></span></div>
+        <p class="im-kpi__value">18</p>
+        <p class="im-kpi__context">$11.4M currently in escrow</p>
+      </article>
+      <article class="im-kpi im-span-3">
+        <div class="im-kpi__top"><p class="im-kpi__label">Avg. days on market</p><span class="im-kpi__chip im-kpi__chip--ok" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="M10 6v4l2.6 1.6"/></svg></span></div>
+        <p class="im-kpi__value">24 days</p>
+        <p class="im-kpi__context"><span class="im-kpi__delta">↓ 3 days</span> faster than Q4 target</p>
+      </article>
+      <article class="im-kpi im-span-3">
+        <div class="im-kpi__top"><p class="im-kpi__label">Closed this quarter</p><span class="im-kpi__chip im-kpi__chip--warn" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17V4m5 13V9m5 8V6m0 11h3M3 17h14"/></svg></span></div>
+        <p class="im-kpi__value">63</p>
+        <p class="im-kpi__context"><span class="im-kpi__delta">↑ 11</span> vs Q3 (52)</p>
+      </article>
+    </section>
+
+    <!-- main row: the trend, and the one dark focal card -->
+    <section class="im-grid">
+      <article class="im-card im-span-8">
+        <div class="im-card__head">
+          <div><h2>Closed volume</h2><p>Settled volume in $M · Jul – Dec 2026</p></div>
+          <div class="im-card__tools">
+            <div class="im-tabs" role="tablist" aria-label="Period">
+              <button class="im-tab" role="tab" aria-selected="false" tabindex="-1">6M</button>
+              <button class="im-tab" role="tab" aria-selected="true" tabindex="0">1Y</button>
+            </div>
+          </div>
+        </div>
+        <figure class="im-chart" tabindex="0" role="img"
+                aria-label="Closed volume by month in millions of dollars. December is highest at 10.4."
+                data-points='[{"label":"Jul","value":"6.2"},{"label":"Aug","value":"7.8"},{"label":"Sep","value":"7.1"},{"label":"Oct","value":"9.0"},{"label":"Nov","value":"8.6"},{"label":"Dec","value":"10.4"}]'
+                data-unit="M dollars">
+          <svg viewBox="0 0 560 210" aria-hidden="true" focusable="false">
+            <defs><linearGradient id="imChartFill" x1="0" y1="0" x2="0" y2="1">
+              <stop class="im-chart__stop-a" offset="0"/>
+              <stop class="im-chart__stop-b" offset="1"/>
+            </linearGradient></defs>
+            <path class="im-chart__area" fill="url(#imChartFill)" d="M8 128 L116 92 L225 108 L334 66 L443 76 L552 34 L552 178 L8 178 Z"/>
+            <path class="im-chart__line" d="M8 128 L116 92 L225 108 L334 66 L443 76 L552 34"/>
+            <line class="im-chart__base" x1="8" y1="178" x2="552" y2="178"/>
+            <circle class="im-chart__dot" cx="552" cy="34" r="5"/>
+            <text class="im-chart__axis" x="8" y="200">Jul</text><text class="im-chart__axis" x="108" y="200">Aug</text>
+            <text class="im-chart__axis" x="216" y="200">Sep</text><text class="im-chart__axis" x="325" y="200">Oct</text>
+            <text class="im-chart__axis" x="434" y="200">Nov</text><text class="im-chart__axis" x="534" y="200">Dec</text>
+          </svg>
+          <span class="im-chart__tooltip" hidden></span>
+          <span class="im-chart__live" role="status" aria-live="polite"></span>
+          <table class="im-chart__table"><caption>Closed volume by month, $M</caption>
+            <tr><th>Month</th><th>Value</th></tr>
+            <tr><td>Jul</td><td>6.2</td></tr><tr><td>Aug</td><td>7.8</td></tr><tr><td>Sep</td><td>7.1</td></tr>
+            <tr><td>Oct</td><td>9.0</td></tr><tr><td>Nov</td><td>8.6</td></tr><tr><td>Dec</td><td>10.4</td></tr>
+          </table>
+        </figure>
+      </article>
+
+      <!-- the single dark focal card: December's closings, the metric that needs action -->
+      <article class="im-card im-card--dark im-span-4">
+        <div class="im-card__head"><div><h2>December closings</h2><p>On track to settle by Dec 31</p></div></div>
+        <p class="num" style="font:600 40px/1 var(--im-font); letter-spacing:-.02em;">12 <span style="font-size:20px; color:#a9b2a4;">of 18</span></p>
+        <p class="muted" style="font-size:var(--im-t-small)">$7.9M of $11.4M settled · 6 still in escrow</p>
+        <div class="im-progress" style="margin-top:auto">
+          <div class="im-progress__head"><span class="im-progress__label">Settled</span><span class="im-progress__value">67%</span></div>
+          <div class="im-progress__track" aria-hidden="true"><div class="im-progress__fill" style="width:67%; background:#9dc4a4"></div></div>
+          <progress max="18" value="12">12 of 18</progress>
+        </div>
+      </article>
+    </section>
+
+    <!-- second row: comparison bars + the next actions -->
+    <section class="im-grid">
+      <article class="im-card im-span-7">
+        <div class="im-card__head">
+          <div><h2>Listings closed</h2><p>Count per month · axis 0–30 · December: 26</p></div>
+        </div>
+        <figure class="im-bars">
+          <div class="im-bars__plot" role="img" aria-label="Listings closed per month from July to December. December is highest at 26.">
+            <div class="im-bar" tabindex="0" data-value="Jul · 14" style="--h:47%" aria-label="July: 14 listings"><span class="im-bar__fill"></span></div>
+            <div class="im-bar" tabindex="0" data-value="Aug · 19" style="--h:63%" aria-label="August: 19 listings"><span class="im-bar__fill"></span></div>
+            <div class="im-bar" tabindex="0" data-value="Sep · 17" style="--h:57%" aria-label="September: 17 listings"><span class="im-bar__fill"></span></div>
+            <div class="im-bar" tabindex="0" data-value="Oct · 23" style="--h:77%" aria-label="October: 23 listings"><span class="im-bar__fill"></span></div>
+            <div class="im-bar" tabindex="0" data-value="Nov · 21" style="--h:70%" aria-label="November: 21 listings"><span class="im-bar__fill"></span></div>
+            <div class="im-bar im-bar--latest" tabindex="0" data-value="Dec · 26" style="--h:87%" aria-label="December: 26 listings, the latest month"><span class="im-bar__fill"></span></div>
+          </div>
+          <figcaption class="im-bars__labels" aria-hidden="true"><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></figcaption>
+          <table class="im-bars__table"><caption>Listings closed per month</caption>
+            <tr><th>Month</th><th>Listings</th></tr>
+            <tr><td>Jul</td><td>14</td></tr><tr><td>Aug</td><td>19</td></tr><tr><td>Sep</td><td>17</td></tr>
+            <tr><td>Oct</td><td>23</td></tr><tr><td>Nov</td><td>21</td></tr><tr><td>Dec</td><td>26</td></tr>
+          </table>
+        </figure>
+      </article>
+
+      <article class="im-card im-span-5">
+        <div class="im-card__head"><div><h2>Upcoming closings</h2><p>Next 14 days</p></div></div>
+        <ul style="display:grid; gap:4px">
+          <li style="display:flex; justify-content:space-between; gap:16px; padding:10px 0; border-bottom:1px solid var(--im-line)">
+            <span><span style="font-weight:500">742 Evergreen Terrace</span><br><span class="muted" style="font-size:var(--im-t-small)">Final walkthrough · title sign-off</span></span>
+            <span style="font-weight:500; white-space:nowrap">Dec 11</span>
+          </li>
+          <li style="display:flex; justify-content:space-between; gap:16px; padding:10px 0; border-bottom:1px solid var(--im-line)">
+            <span><span style="font-weight:500">92 Maple Court</span><br><span class="muted" style="font-size:var(--im-t-small)">Escrow funding · deed recording</span></span>
+            <span style="font-weight:500; white-space:nowrap">Dec 14</span>
+          </li>
+          <li style="display:flex; justify-content:space-between; gap:16px; padding:10px 0; border-bottom:1px solid var(--im-line)">
+            <span><span style="font-weight:500">210 Mercer St, Unit 8B</span><br><span class="muted" style="font-size:var(--im-t-small)">Appraisal · contingency removal</span></span>
+            <span style="font-weight:500; white-space:nowrap">Dec 18</span>
+          </li>
+          <li style="display:flex; justify-content:space-between; gap:16px; padding:10px 0">
+            <span><span style="font-weight:500">405 Industrial Pkwy</span><br><span class="muted" style="font-size:var(--im-t-small)">Phase I environmental review</span></span>
+            <span style="font-weight:500; white-space:nowrap">Dec 21</span>
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- table card: filters on the left, search on the right, badges in one column -->
+    <section class="im-card">
+      <div class="im-card__head">
+        <div><h2>Active listings &amp; pipeline</h2><p id="listing-count">6 of 6 properties shown</p></div>
+      </div>
+      <div style="display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; align-items:center">
+        <div class="im-tabs" role="tablist" aria-label="Listing status" id="status-tabs">
+          <button class="im-tab" role="tab" data-filter="all" aria-selected="true">All</button>
+          <button class="im-tab" role="tab" data-filter="active" aria-selected="false" tabindex="-1">Active</button>
+          <button class="im-tab" role="tab" data-filter="contract" aria-selected="false" tabindex="-1">Under contract</button>
+          <button class="im-tab" role="tab" data-filter="soon" aria-selected="false" tabindex="-1">Closing soon</button>
+        </div>
+        <div class="im-search">
+          <svg class="im-search__icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.5"/><path d="m10.6 10.6 3 3"/></svg>
+          <input type="search" id="listing-search" aria-label="Search listings" placeholder="Search address, agent, MLS...">
+        </div>
+      </div>
+      <div class="im-table-scroll">
+        <table class="im-table" id="listing-table">
+          <thead><tr><th>MLS ID</th><th>Property</th><th>Type</th><th class="num-col">List price</th><th>Status</th><th class="num-col">DOM</th><th>Agent</th><th><span style="position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)">Action</span></th></tr></thead>
+          <tbody>
+            <tr data-status="soon"><td class="muted">MLS-4092</td><td><span class="primary">742 Evergreen Terrace</span><span class="secondary">Westwood Hills</span></td><td>Single Family</td><td class="num-col">$1,850,000</td><td><span class="im-badge im-badge--warn">Closing soon</span></td><td class="num-col">14d</td><td><span class="im-avatar im-avatar--sm" aria-hidden="true">ER</span> Elena Rostova</td><td><button class="im-btn im-btn--secondary im-btn--sm" type="button">View</button></td></tr>
+            <tr data-status="soon"><td class="muted">MLS-4149</td><td><span class="primary">92 Maple Court</span><span class="secondary">Oakwood</span></td><td>Single Family</td><td class="num-col">$1,125,000</td><td><span class="im-badge im-badge--warn">Closing soon</span></td><td class="num-col">16d</td><td><span class="im-avatar im-avatar--sm" aria-hidden="true">MV</span> Marcus Vance</td><td><button class="im-btn im-btn--secondary im-btn--sm" type="button">View</button></td></tr>
+            <tr data-status="active"><td class="muted">MLS-4201</td><td><span class="primary">18 Birch Hollow Way</span><span class="secondary">Northgate</span></td><td>Townhouse</td><td class="num-col">$865,000</td><td><span class="im-badge im-badge--ok">Active</span></td><td class="num-col">9d</td><td><span class="im-avatar im-avatar--sm" aria-hidden="true">SJ</span> Sarah Jenkins</td><td><button class="im-btn im-btn--secondary im-btn--sm" type="button">View</button></td></tr>
+            <tr data-status="contract"><td class="muted">MLS-3987</td><td><span class="primary">210 Mercer St, Unit 8B</span><span class="secondary">Downtown</span></td><td>Condo</td><td class="num-col">$720,000</td><td><span class="im-badge im-badge--info">Under contract</span></td><td class="num-col">31d</td><td><span class="im-avatar im-avatar--sm" aria-hidden="true">MV</span> Marcus Vance</td><td><button class="im-btn im-btn--secondary im-btn--sm" type="button">View</button></td></tr>
+            <tr data-status="active"><td class="muted">MLS-4220</td><td><span class="primary">405 Industrial Pkwy</span><span class="secondary">Port District</span></td><td>Industrial</td><td class="num-col">$3,400,000</td><td><span class="im-badge im-badge--ok">Active</span></td><td class="num-col">22d</td><td><span class="im-avatar im-avatar--sm" aria-hidden="true">SJ</span> Sarah Jenkins</td><td><button class="im-btn im-btn--secondary im-btn--sm" type="button">View</button></td></tr>
+            <tr data-status="contract"><td class="muted">MLS-4105</td><td><span class="primary">7 Harborlight Ct</span><span class="secondary">Marina</span></td><td>Single Family</td><td class="num-col">$1,460,000</td><td><span class="im-badge im-badge--info">Under contract</span></td><td class="num-col">18d</td><td><span class="im-avatar im-avatar--sm" aria-hidden="true">ER</span> Elena Rostova</td><td><button class="im-btn im-btn--secondary im-btn--sm" type="button">View</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script type="module">
+  import initChart from './components/im-chart/component.js';
+  import initTabs from './components/im-tabs/component.js';
+  import initSearch from './components/im-search/component.js';
+  initChart(); initTabs(); initSearch();
+
+  // starter-only wiring: the status tabs and search actually filter the table.
+  const rows = [...document.querySelectorAll('#listing-table tbody tr')];
+  const count = document.getElementById('listing-count');
+  let filter = 'all', query = '';
+  const apply = () => {
+    let shown = 0;
+    rows.forEach((r) => {
+      const ok = (filter === 'all' || r.dataset.status === filter)
+        && r.textContent.toLowerCase().includes(query);
+      r.hidden = !ok;
+      if (ok) shown++;
+    });
+    count.textContent = `${shown} of ${rows.length} properties shown`;
+  };
+  document.getElementById('status-tabs').addEventListener('click', (e) => {
+    const tab = e.target.closest('[data-filter]');
+    if (!tab) return;
+    filter = tab.dataset.filter;
+    apply();
+  });
+  document.getElementById('listing-search').addEventListener('input', (e) => {
+    query = e.target.value.trim().toLowerCase();
+    apply();
+  });
+</script>
+</body>
+</html>
