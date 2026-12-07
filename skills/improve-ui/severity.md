@@ -2,6 +2,10 @@
 
 Use this format when `improve-ui` produces a standalone UI review. If another skill orchestrates the work, that skill's reporting rules replace this file.
 
+## Report anti-slop findings as user impact
+
+Do not report “looks AI-generated” as a taste judgment. Name the observable cause and consequence: repeated equal-weight cards hide the primary task; decorative badges add scan noise; a gradient makes focus contrast unstable; vague copy prevents the user from predicting the result. Only call a visual pattern a finding when it affects comprehension, hierarchy, trust, consistency or accessibility. Include the removal test or comparison that supports the finding when relevant.
+
 ## Severity
 
 Choose the highest level that fits. If the evidence sits between two levels, choose the higher one.

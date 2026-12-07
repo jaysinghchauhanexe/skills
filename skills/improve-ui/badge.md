@@ -22,7 +22,7 @@ Never rely on color alone. Pair status color with text, an icon, a shape or an a
 
 ## Icon rule
 
-When the project already uses an icon library, every badge gets one meaningful icon on the left. Choose an icon that reinforces the label: activity for active, calendar for a schedule, message for a comment, send for a message, users for participants. Keep the icon inside the badge's normal flow so it aligns with the text.
+An icon is optional, not a badge requirement. Add one only when the state is faster to recognize as a symbol, the icon is used consistently for that meaning elsewhere, and the label still works without it. A badge for a category or short piece of metadata is often clearer as text alone. Do not add an icon merely to make an empty pill feel designed.
 
 Never use a decorative dot or circle as the badge icon. If a badge benefits from a familiar status symbol and the project has no icon library, create a small inline SVG check, warning, lock, calendar or similar meaningful icon. If no icon is needed, render the badge as text only. Do not invent an emoji, Unicode symbol, CSS dot or circle to fill the space. This is a site-wide rule: do not reintroduce dot markers in eyebrows, section labels, feature lists, card metadata, timelines, or other nearby UI either.
 
@@ -45,6 +45,8 @@ Never use a decorative dot or circle as the badge icon. If a badge benefits from
 ## Shape and dimensions
 
 Use a small, consistent height and horizontal padding. A pill shape works well for short statuses; use a modest radius when the rest of the product uses rounded rectangles. Match the compact, airy proportions of a label rather than squeezing the text against the edge.
+
+Do not default every label to a pill. Use a low-radius label, inline text, a key-value row or a divider when the content is not a discrete state. Reserve high-contrast or fully rounded treatment for a small number of scannable states; a page covered in equal pills has no hierarchy.
 
 ```css
 .badge {
@@ -118,6 +120,12 @@ Keep badge labels short. If a label can be long, define a maximum width and expo
   text-overflow: ellipsis;
 }
 ```
+
+## Anti-slop review
+
+Before adding a badge, identify the missing sentence it saves the user from reading. If it does not shorten recognition, distinguish a real state, or support filtering, remove it. Do not use “New”, “Popular”, “AI-powered”, “Featured” or “Best” as decorative endorsements without a product rule and a way for the user to verify the claim. Do not use a status badge for information that is already obvious from a heading, button label or surrounding sentence.
+
+Differentiate tag, badge and chip behavior: a read-only label is not clickable; a selectable or dismissible item needs the corresponding control semantics and states. If a count changes the user's next action, show the count; if not, omit the number. Test long, translated and zero-state labels, and confirm that the badge does not outrank the content it annotates.
 
 ## Good and bad examples
 

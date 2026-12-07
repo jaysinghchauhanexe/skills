@@ -2,6 +2,12 @@
 
 Use this reference for hero sections, landing pages, dashboards and any surface where the interface feels technically correct but visually generic. The goal is a deliberate composition with clear hierarchy, not decoration for its own sake.
 
+## Anti-slop composition test
+
+Generic polish usually appears when the page has interchangeable sections: a centered headline, gradient glow, three equal cards, logo row, testimonial and rounded CTA with no product evidence. Replace the recipe with a specific promise, believable content, an asymmetric but legible focal point, and proof that belongs to the product. Use repetition for rhythm, not because every concept deserves a card.
+
+At first glance, identify the subject, the next action and the reason to trust it. If the answer depends on decorative effects, rewrite the content or rebuild the composition before adding more polish.
+
 ## Start with composition
 
 Before changing colors or adding cards, identify:

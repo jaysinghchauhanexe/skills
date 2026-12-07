@@ -1,5 +1,11 @@
 # Spacing
 
+## Anti-slop spacing test
+
+Spacing should reveal relationships: label to value, control to feedback, item to item, group to group. Do not use giant empty hero padding, identical card padding or a uniform `gap` everywhere to make a layout look premium. Start from content density and reading order, then use the smallest change that makes the relationship legible.
+
+Audit repeated components in context. If every card has the same generous breathing room despite different content, the page is likely using whitespace as decoration. If unrelated sections share the same gap, add a real grouping cue or revise the hierarchy instead of stretching the page.
+
 Use this reference when reviewing layout rhythm, padding, margins, gaps and section spacing. Inspect existing spacing tokens first. If the project has no coherent scale, use a `4px` base unit and keep values consistent.
 
 ## Use the spacing scale

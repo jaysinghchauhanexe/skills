@@ -1,5 +1,11 @@
 # Gradients
 
+## Anti-slop gradient test
+
+Use a gradient only when it creates a meaningful spatial transition, expresses an established brand material, separates a section, or protects a focal object. One restrained field is usually more credible than a gradient on every card, button and heading. Avoid the familiar purple-blue “AI glow”, rainbow washes, mesh blobs and animated aurora defaults unless the product's identity and content justify them.
+
+Before keeping a gradient, compare a flat-color version at the same viewport. If the flat version is clearer, more readable and equally distinctive, keep the flat version. Never put important text directly over a changing or high-chroma field without a stable reading surface.
+
 Use this reference when adding or reviewing gradients in buttons, hero sections, cards or page backgrounds. Gradients should support hierarchy, depth or brand expression. They should not compensate for weak layout or unclear content.
 
 ## Use OKLCH for new gradients

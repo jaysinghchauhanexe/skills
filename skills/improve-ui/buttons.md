@@ -32,6 +32,12 @@ Danger   >  neutral alternative when the action is destructive
 
 Keep destructive actions visually distinct, but do not make every warning red. A danger button should describe the consequence in its label, such as `Delete project`, not just `Confirm`.
 
+## Anti-slop decision test
+
+Start with the action's consequence, not its visual variant. If an action navigates, use a link; if it changes a persistent setting, use a toggle or select; if it only labels a result, use text. Give one action the strongest treatment because it is the next best step, not because the screen needs a colorful object. More than one primary button is a product-flow signal: simplify the decision or split the task before styling both equally.
+
+Avoid “button soup”: pills for every link, outlined controls beside filled controls, icon-plus-label on every action, and hover animations that make static controls look alive. A button should be identifiable by semantics, label, placement and consistent control grammar. Do not use gradients, glass or shadows to compensate for weak wording.
+
 ## Sizes and dimensions
 
 Use the existing size scale when the project has one. Otherwise, start with these practical defaults and tune them to the surrounding typography.
@@ -147,6 +153,8 @@ Keep the button's width stable during loading. Replace the label with a spinner 
 ```
 
 Do not communicate disabled state through opacity alone if it makes the label unreadable. Do not remove focus outlines without providing an equally visible replacement.
+
+Hover is feedback, not a required visual transformation. Keep layout stable, make focus visible without a mouse, and ensure disabled controls remain readable enough to understand why an action is unavailable. Loading should preserve the action's meaning and width; do not replace a useful label with an unexplained spinner.
 
 ## Danger buttons and confirmation
 

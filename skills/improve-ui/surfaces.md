@@ -2,6 +2,12 @@
 
 Use this reference when designing cards, panels, images, borders, radii, shadows and hero or section backgrounds. Surfaces should clarify hierarchy and grouping, not turn every element into a floating card.
 
+## Anti-slop surface test
+
+Do not wrap every element in a rounded card. A card is justified when its content forms an independent unit, has a distinct task, or needs separation from adjacent content. Use a list, table, shared section background or divider when those structures communicate the relationship better. Avoid the repeated recipe of white card + large radius + border + shadow + floating icon; it makes unrelated content look interchangeable.
+
+Choose at most the surface cues needed for the job: contrast, boundary, elevation, radius or spacing. If all are strong, the surface becomes a component showcase instead of a hierarchy. Remove shadows and borders during review; the content order should still be understandable.
+
 Cards may use a meaningful icon when it improves scanning—for example, a lock for security, a check for completion or an arrow for navigation. If the project has no icon library, draw that symbol as a small inline SVG using the conventions in [icons.md](icons.md). Do not add colored dots, circles or invented marks to card headers just to create visual interest.
 
 ## Liquid Glass and glassmorphism

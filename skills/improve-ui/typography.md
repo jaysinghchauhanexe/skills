@@ -1,5 +1,11 @@
 # Typography
 
+## Anti-slop type decisions
+
+Typography is the interface's voice. Choose type roles from the product's content and character, not from a generic startup landing-page recipe. Do not use an oversized all-caps eyebrow, a dramatic gradient headline, extreme weight contrast or pseudo-editorial line breaks to manufacture personality. Distinctiveness can come from vocabulary, measure, rhythm, a real brand typeface or deliberate restraint.
+
+Audit the words as well as the CSS. Replace vague filler such as “seamless”, “powerful”, “unlock”, “supercharge” and “AI-powered” with a concrete outcome, object or action when the product allows it. Keep headings specific enough that the layout still makes sense with color and imagery removed.
+
 Use this reference when reviewing or changing type. First inspect the site's existing type scale, font files, CSS variables, component styles or Tailwind theme. If the system is coherent, preserve it. Change it only when the scale, hierarchy, readability or responsive behavior is visibly wrong.
 
 ## Adapt to the site's character

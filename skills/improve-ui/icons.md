@@ -2,6 +2,12 @@
 
 Use this reference when designing, importing or reviewing interface icons.
 
+## Anti-slop icon test
+
+Use an icon when it improves recognition, scanning or spatial orientation. Do not add icons to every heading, card, badge and button as visual filler. Familiarity is contextual: a magnifier can mean search, but an abstract sparkle, brain, magic wand or gradient blob should not imply “AI” without a product-specific explanation. Prefer the same symbol for the same action and a label when recognition is uncertain.
+
+Do not create a bespoke glyph when the product already has a family. Avoid mixing outline, filled, duotone and 3D styles in one surface. Inspect negative space and optical weight at the actual render size; the icon should support adjacent content rather than become the loudest object.
+
 ## When no icon library exists
 
 Create simple inline SVG icons when an action or state benefits from a familiar symbol. Arrows, chevrons, checkmarks, plus signs, close icons, external-link symbols, search, menu and play controls are appropriate custom SVG candidates. Use a consistent `24 × 24` viewBox, `currentColor`, a restrained stroke width and `aria-hidden="true"` when adjacent text already names the action. Keep custom icons functional and minimal; do not create dots, circles or abstract marks to fill empty space.

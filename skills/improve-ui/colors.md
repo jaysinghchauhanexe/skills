@@ -1,5 +1,11 @@
 # Colors
 
+## Anti-slop color decisions
+
+Color is a scarce attention budget. Use the strongest chroma for actions, selection and states that require a response; keep metadata and structural surfaces quiet. Do not make every section a different gradient or every category a saturated color. A palette feels intentional when roles repeat and exceptions have a reason, not when every component is colorful.
+
+Do not invent a neon accent because it is common in generated interfaces. Derive color from the existing brand, content, data meaning and theme. If a color cannot be named as a stable semantic role, it probably does not belong in a shared component. Check the actual rendered pair, adjacent surfaces, focus state and grayscale reading order; a beautiful token can still fail in context.
+
 Use this reference when reviewing or changing interface color. Inspect existing design tokens, theme variables, Tailwind colors and dark-mode rules first. If the site already has a coherent color system, reuse it instead of introducing a parallel palette.
 
 ## Preserve the existing system
