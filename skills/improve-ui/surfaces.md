@@ -144,6 +144,18 @@ Keep these adjustments local to the asset or component. Do not add global offset
 
 ## Images and media
 
+## Device and product mockups
+
+Use a real product screenshot, a believable in-product state or a purpose-built fake UI artifact. Do not build the focal device as a black rounded rectangle with a random screen, bezel, glow and tilt.
+
+- Do keep the device frame, screen crop, status chrome, radius, perspective and shadow consistent with one physical object.
+- Do keep the UI inside the device readable at the rendered size; simplify the screen rather than shrinking it into noise.
+- Do use perspective only when it supports the composition and does not distort the product state.
+- Do use one material logic: a photographic device frame with a flat UI needs an intentional contrast; do not mix bevels, neon glows and unrelated glass effects.
+- Do keep the device's supporting light source connected to the page's named gradient or surface material.
+- Do provide a flat, undistorted mobile fallback when perspective or bleed makes the screen unreadable.
+- Do not use the device frame as evidence of a feature the screen does not demonstrate.
+
 Use an inner outline for images when the image edge needs separation. An outline does not change layout size like a border can.
 
 ```css

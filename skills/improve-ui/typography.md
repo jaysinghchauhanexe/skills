@@ -2,6 +2,18 @@
 
 ## Anti-slop type decisions
 
+Treat the default-font problem as a decision problem, not a ban on a specific font. Inter and other popular UI sans faces are allowed when the project already uses them or when they are deliberately paired and tuned. Do not use one neutral geometric sans for every role at default weights, sizes and spacing.
+
+For a new visual direction, choose one characterful display or headline face and one quiet reading/UI face, or choose one family with enough optical and weight range to create real contrast. Stop at two families unless the brief requires more. Record why each face belongs to the product's audience and voice.
+
+Make at least one deliberate typographic move when using a common font: pair it with a contrasting headline face, define a non-default scale, tune display tracking, use optical sizing, or create a product-specific numeral treatment. Do not change fonts without changing the hierarchy and spacing that make the choice intentional.
+
+Do not make a page look modern by using the same heavy geometric sans, oversized white heading and pink gradient word everywhere. Define a type system with these roles before styling: display or headline, title, body, label and numeric/data where applicable. Give each role a reason, measure, weight and line-height.
+
+Use one family when it has enough range. Use two families only when the contrast has a named role—for example, an expressive display face paired with a neutral reading face. Do not pair fonts because they are individually fashionable. Do not use a display or script face for body copy, labels, prices or dense UI.
+
+Prefer a solid accent color, weight, italics, an alternate face or an inline object for emphasis. Do not use gradient-filled text by default. If gradient text is explicitly part of the brand, apply it to one short phrase, keep a solid-color fallback and verify it in forced colors and reduced-transparency contexts.
+
 Typography is the interface's voice. Choose type roles from the product's content and character, not from a generic startup landing-page recipe. Do not use an oversized all-caps eyebrow, a dramatic gradient headline, extreme weight contrast or pseudo-editorial line breaks to manufacture personality. Distinctiveness can come from vocabulary, measure, rhythm, a real brand typeface or deliberate restraint.
 
 Audit the words as well as the CSS. Replace vague filler such as “seamless”, “powerful”, “unlock”, “supercharge” and “AI-powered” with a concrete outcome, object or action when the product allows it. Keep headings specific enough that the layout still makes sense with color and imagery removed.
@@ -67,6 +79,10 @@ Do not enlarge an eyebrow to `20px` just because the element is an `h4`. Use the
 
 ## Weight, line-height and measure
 
+- Use `text-wrap: balance` for short headings and `text-wrap: pretty` for longer supporting copy when supported; do not insert manual line breaks to force a screenshot-like composition unless the break is part of the content direction.
+- Keep display headlines short enough to read as a single thought. If a headline needs many lines, reduce its size, widen its measure or rewrite it before adding decorative treatment.
+- Use optical size and variable font axes only when the loaded font supports them. Verify that the chosen weight exists; do not simulate a heavy weight that damages counters and spacing.
+
 - Use weight to clarify hierarchy, not to make every label feel important.
 - Keep body text at a comfortable reading weight. Reserve the heaviest weight for headings, key metrics or deliberate brand expression.
 - Use tighter line-height for large headings and more generous line-height for paragraphs.
@@ -98,6 +114,8 @@ Do not enlarge an eyebrow to `20px` just because the element is an `h4`. Use the
 ```
 
 ## Responsive type
+
+At each breakpoint, check the headline as a composition: no orphaned one-word lines, no cramped line-height, no collision with the visual, no CTA pushed below the fold by oversized type, and no mobile heading that is merely a scaled desktop heading. Use a separate mobile measure and line-height when needed.
 
 Scale large display text down when it would dominate a small viewport or force awkward wrapping. Keep body text readable instead of shrinking it to solve layout problems.
 

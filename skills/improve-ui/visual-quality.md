@@ -4,6 +4,20 @@ Use this reference for hero sections, landing pages, dashboards and any surface 
 
 ## Anti-slop composition test
 
+## Generated-look rejection test
+
+Reject the result and revise it when three or more of these are true:
+
+- the background is a smooth blue/purple/pink blur with no material or spatial reason;
+- the headline is a generic heavy sans with an arbitrary line break or gradient word;
+- the hero phone is a tilted black frame whose screen is too small or too generic to read;
+- the CTA uses a default pill, gradient, glow and lift together;
+- the grid changes border colors instantly between states;
+- every component has the same rounded rectangle grammar;
+- the page could be relabeled for another product without changing its composition.
+
+Fix the largest failure in this order: type and message, product artifact, composition, surface material, state transitions, then decorative polish.
+
 Generic polish usually appears when the page has interchangeable sections: a centered headline, gradient glow, three equal cards, logo row, testimonial and rounded CTA with no product evidence. Replace the recipe with a specific promise, believable content, an asymmetric but legible focal point, and proof that belongs to the product. Use repetition for rhythm, not because every concept deserves a card.
 
 At first glance, identify the subject, the next action and the reason to trust it. If the answer depends on decorative effects, rewrite the content or rebuild the composition before adding more polish.

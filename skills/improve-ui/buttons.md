@@ -63,6 +63,10 @@ Use a consistent `line-height`, and let horizontal padding expand for longer lab
 
 ## Borders, radius and surfaces
 
+Do not use a full pill radius by default. Match the radius to the product's surface language and use a smaller radius for compact controls than for a large panel. A landing-page CTA may be expressive, but it must still share geometry with inputs, menus and other controls.
+
+Give state changes a stable base box. Keep border width, padding, label width and icon position constant across default, hover, focus-visible and pressed states. Transition color, background, shadow, transform or opacity instead of swapping an instantaneous border or shape.
+
 Use the same radius family as inputs, menus and cards. A button should look like part of the same control system.
 
 ```css
@@ -155,6 +159,8 @@ Keep the button's width stable during loading. Replace the label with a spinner 
 Do not communicate disabled state through opacity alone if it makes the label unreadable. Do not remove focus outlines without providing an equally visible replacement.
 
 Hover is feedback, not a required visual transformation. Keep layout stable, make focus visible without a mouse, and ensure disabled controls remain readable enough to understand why an action is unavailable. Loading should preserve the action's meaning and width; do not replace a useful label with an unexplained spinner.
+
+Do not make buttons look like generated decoration: do not combine a gradient fill, glow shadow, excessive radius, floating icon and lift animation in one control. Choose one primary visual cue and one state cue.
 
 ## Danger buttons and confirmation
 

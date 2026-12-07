@@ -2,6 +2,10 @@
 
 ## Anti-slop gradient test
 
+Never use a smooth blue-purple-pink blur as the page's only art direction. It is a default generator signature. Before using any gradient, name its material or spatial role: light through glass, dyed paper, a stage light, a brand surface, a horizon, or a transition between sections.
+
+Add a second authored layer only when it has a reason and a source: grain for physical texture, refraction for glass, ribs for a directional material, or light falloff for a focal object. Do not add random noise, SVG blobs or a noise data URI merely to disguise a generic gradient.
+
 Use a gradient only when it creates a meaningful spatial transition, expresses an established brand material, separates a section, or protects a focal object. One restrained field is usually more credible than a gradient on every card, button and heading. Avoid the familiar purple-blue “AI glow”, rainbow washes, mesh blobs and animated aurora defaults unless the product's identity and content justify them.
 
 Before keeping a gradient, compare a flat-color version at the same viewport. If the flat version is clearer, more readable and equally distinctive, keep the flat version. Never put important text directly over a changing or high-chroma field without a stable reading surface.
@@ -16,14 +20,20 @@ When creating new colors, use OKLCH stops by default. Preserve the project's exi
 .hero {
   background:
     linear-gradient(135deg,
-      oklch(62% 0.2 265) 0%,
-      oklch(48% 0.18 305) 100%);
+      var(--gradient-start) 0%,
+      var(--gradient-end) 100%);
 }
 ```
+
+Define `--gradient-start` and `--gradient-end` from the product's existing semantic palette. Do not copy a hue from this example into a project that does not already use it.
 
 Keep the number of stops small. Two stops are usually enough; add a third only when it creates a deliberate transition or protects text contrast.
 
 ## Hero and section backgrounds
+
+For a product hero, attach the strongest color event to the product visual or the section boundary—not to the whole viewport. Keep the copy region on a stable page or panel surface. If the visual is a phone, let the light support its silhouette and screen content; do not put an unrelated blue glow behind a dark phone just because the phone is the hero asset.
+
+Define a mobile fallback separately. On narrow screens, use a flat or low-chroma surface, move the light source behind the focal edge, or remove the gradient. Do not carry a wide desktop glow unchanged into a phone layout.
 
 For a hero, place the visual energy behind the section rather than behind every element. Keep content on a stable reading surface or add a scrim when the background competes with text.
 
@@ -42,7 +52,7 @@ For a hero, place the visual energy behind the section rather than behind every 
   content: "";
   background: radial-gradient(
     circle at 75% 20%,
-    oklch(78% 0.14 260 / 0.38),
+    color-mix(in oklch, var(--color-brand) 38%, transparent),
     transparent 52%
   );
 }
@@ -71,6 +81,8 @@ When a translucent surface is part of the design language, a restrained blur can
 Do not use gradients as the only signal for status, selection or errors. Pair them with text, icons or other state cues.
 
 ## Direction and motion
+
+Do not change gradient stops or border colors instantly when a card, tile or section changes state. Transition the affected property over a short, consistent duration, or use a stable border plus a transitioning surface, shadow or highlight. Verify hover, focus, pressed, selected, loading and reduced-motion states.
 
 Use logical or semantic direction. A decorative gradient may remain visually fixed in RTL, while a directional transition should follow the layout. Respect `prefers-reduced-motion` when animating gradient positions.
 

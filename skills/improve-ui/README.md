@@ -53,14 +53,19 @@ For the exact workflow, prohibitions and finish gate, use [`SKILL.md`](SKILL.md)
 - Do give the page a deliberate visual point of view with expressive type, a surface system, a product-specific motif and a composed focal area.
 - Do use bento/editorial composition, layered depth, oversized type, image-led sections, interactive previews and purposeful microinteractions when they fit the product.
 - Do define motion as a trigger, property, duration, easing curve and result; provide a reduced-motion path.
+- Do research typography and gradients as systems: assign type roles, balance headings, give gradients a material or spatial job, and define mobile fallbacks.
+- Do choose typography deliberately: pair a characterful headline face with a quiet body/UI face or use one family with a demonstrated range; define the scale, weights and spacing.
+- Do use real product artifacts or believable fake UI; do not use a tilted black phone, smooth blue glow or default pill CTA as a substitute for art direction.
+- Do transition borders, surfaces and shadows between component states; do not change them instantaneously.
 - Do study two to four current references, including Mobbin for product flows, and borrow structure or interaction—not branding or exact layouts.
 - Do verify applicable viewports and reachable states.
 - Do report what was checked and use `GATE: PASS`, `GATE: OPEN` or `GATE: ERROR`.
 - Do not invent product facts or use decorative dots, circles or marker shapes.
 - Do not ship a page that is only centered copy, buttons and a small screenshot when the product supports richer composition.
 - Do not stack trends, add motion without a trigger, or copy a reference site's identity.
+- Do not use smooth blue/purple/pink blur gradients, gradient text, generic heavy sans typography or device mockups by default.
 - Do not add visual treatments without a clear task, state, relationship or content role.
 
 ## Research anchors
 
-The guidance is informed by established design-system and accessibility practice: [WCAG 2.2](https://www.w3.org/TR/WCAG22/), [Mobbin web patterns](https://mobbin.com/explore/web), [Carbon tags and status indicators](https://www.carbondesignsystem.com/building-blocks/core/components/tag/guidelines), [GOV.UK buttons](https://design-system.service.gov.uk/components/button/), [GOV.UK spacing](https://design-system.service.gov.uk/styles/spacing/), [Material motion and easing](https://m1.material.io/motion/duration-easing.html), [Material cards and elevation](https://m2.material.io/go/design-cards/), and [MDN reduced-motion guidance](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using_for_accessibility). These are decision anchors, not templates to reproduce.
+The guidance is informed by established design-system and accessibility practice: [WCAG 2.2](https://www.w3.org/TR/WCAG22/), [Material typography](https://m3.material.io/styles/typography/applying-type), [Bruvora's anti-slop typography guide](https://www.bruvora.com/blog/stop-ai-slop-typography), [MDN text wrapping](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-wrap), [Mobbin web patterns](https://mobbin.com/explore/web), [Material motion and easing](https://m1.material.io/motion/duration-easing.html), [Material cards and elevation](https://m2.material.io/go/design-cards/), [MDN reduced-motion guidance](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries/Using_for_accessibility), and [Studio 2am's gradient-background article](https://studio2am.co/blogs/news/gradient-background-design-for-landing-pages-that-dont-look-ai-generated). These are decision anchors, not templates to reproduce.
