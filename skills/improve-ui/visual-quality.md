@@ -22,7 +22,13 @@ Fix the largest failure in this order: type and message, focal subject, composit
 
 Generic polish usually appears when the page has interchangeable sections: a centered headline, gradient glow, three equal cards, logo row, testimonial and rounded CTA with no product evidence. Replace the recipe with a specific promise, believable content, an asymmetric but legible focal point, and proof that belongs to the product. Use repetition for rhythm, not because every concept deserves a card.
 
-At first glance, identify the subject, the next action and the reason to trust it. If the answer depends on decorative effects, rewrite the content or rebuild the composition before adding more polish.
+At first glance, identify the subject, the next action and the reason to trust it. Keep the frame quiet enough for those elements to lead. If the answer depends on decorative effects, rewrite the content or rebuild the composition before adding more polish.
+
+## Remove what does not earn attention
+
+Every visible element should have one job: explain the product, establish hierarchy, support the primary action, show credible evidence or provide necessary feedback. Before adding a badge, caption, ornament, secondary action, floating label or extra surface, ask whether it improves understanding or actionability. If it does not, remove it. A composed section is not a collection of individually polished objects; it is a small number of elements with clear relationships and one dominant focal point.
+
+Keep the number of competing focal elements low. Do not stack a large headline, multiple accent treatments, decorative shapes, several floating objects and multiple equally strong CTAs in the same view. Let one subject lead, let supporting content stay visually quiet, and use whitespace as structure rather than filling every gap.
 
 ## Consistency and width check
 

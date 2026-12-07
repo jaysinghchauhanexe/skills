@@ -15,6 +15,9 @@ The skill includes focused references for:
 - buttons, badges and icons
 - colors, gradients and surfaces
 - spacing and typography
+- restrained, purposeful typography choices
+- minimal compositions with clear focal hierarchy
+- repeatable visual test cases for skill evaluation
 - visual composition and quality review
 - scroll-linked section choreography
 - severity, confidence and review reporting

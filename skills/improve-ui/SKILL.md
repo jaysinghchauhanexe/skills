@@ -11,6 +11,7 @@ Use this skill to improve any existing website or interface: marketing, editoria
 
 - Do inspect the actual route, component, styles, shared tokens and assets before changing them.
 - Do identify the primary user task and primary action before styling.
+- Do keep the composition minimal: include only elements that explain the product, support the task, establish hierarchy or provide a necessary action; remove decorative or redundant elements that compete with the focal point.
 - Do reuse existing tokens, components, icons, spacing and responsive conventions.
 - Do fix hierarchy, interaction, layout and accessibility before visual polish.
 - Do make each section, component and visual treatment serve a named user task, state, relationship or content role.
@@ -25,6 +26,8 @@ Use this skill to improve any existing website or interface: marketing, editoria
 - Do use modern composition techniques when they fit the site: bento grids, editorial or asymmetric grids, layered depth, oversized type, image-led sections, interactive previews, scroll-linked reveals or tactile surfaces.
 - Do make every custom component feel authored for the product while keeping shared tokens, interaction rules and accessibility behavior consistent.
 - Do use one page-wide container contract, type system, radius family, border hierarchy and surface ladder; vary composition without changing the underlying grammar.
+- Do treat monospace as an exception, not a default: use the site's primary reading or display type for UI, labels, headings, navigation and most data; introduce a mono face only when real code-like content or a clearly demonstrated personality benefit justifies it.
+- Do use normal or medium weights for most text; use semibold only on H1 or H2 when the hierarchy needs it, and use bold only when the site's established personality is intentionally bold.
 - Do add microinteractions to meaningful triggers: hover, press, focus, expand, filter, drag, submit, success, error or navigation.
 - Do use CSS transitions or animation with an explicit property, trigger, duration, easing curve and reduced-motion fallback.
 - Do use scroll-based animation when it clarifies the order, relationship or progression of a section; for multi-part explanations, choreograph the content as a readable sequence with a stable final state. Use [section-motion.md](section-motion.md).
@@ -35,10 +38,12 @@ Use this skill to improve any existing website or interface: marketing, editoria
 - Do not add one-off values when an existing token or component can be reused.
 - Do not make a component look finished by adding borders, gradients, shadows, cards or rounded corners to a weak layout.
 - Do not make every item, card, row or control equally prominent.
+- Do not add visual elements merely to fill space or make a section feel richer; if removing an element does not reduce understanding, trust or actionability, remove it.
 - Do not use color alone to communicate status.
 - Do not remove keyboard access, focus indicators, readable contrast or reduced-motion support for visual reasons.
 - Do not create clipping, overlap or accidental horizontal scrolling.
 - Do not use generic stock or generated imagery when it could represent any company in the category.
+- Do not use monospace to signal "tech," "developer" or modernity by default, and do not spread it across a page once a small, intentional use would communicate the role.
 - Do not use smooth blue/purple/pink blur gradients, gradient text, generic heavy sans typography or decorative mockups by default.
 - Do not make the interface intentionally plain, static or “safe” when the brief and product allow expressive composition.
 - Do not copy a reference site's branding, copy, layout measurements or signature effect. Borrow the interaction idea or composition principle only.
@@ -152,6 +157,7 @@ Read only the files relevant to the surface being changed. Treat their anti-patt
 - [icons.md](icons.md) for icon and SVG rules.
 - [buttons.md](buttons.md) for button hierarchy, dimensions and states.
 - [typography.md](typography.md) for type roles, scale and readability.
+- [test-cases.md](test-cases.md) for repeatable visual scenarios and expected outcomes when exercising this skill.
 - [colors.md](colors.md) for semantic colors, contrast, themes and non-color cues.
 - [gradient.md](gradient.md) for gradients, legibility and reduced motion.
 - [spacing.md](spacing.md) for containers, gaps and responsive rhythm.

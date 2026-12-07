@@ -1,5 +1,19 @@
 # Typography
 
+## Monospace is opt-in
+
+Do not use a monospace font as the default personality shortcut. Use the established display, reading or UI face for headings, body copy, navigation, labels, buttons, forms and most metrics. A mono face is appropriate only when one of these is true:
+
+- the content is genuinely code-like, such as code, commands, file paths, tokens or tabular technical values;
+- the existing product identity has a documented mono treatment that is still legible and intentional;
+- a small, clearly scoped use adds distinctive personality that the primary type system cannot provide on its own.
+
+When the third case applies, name the personality role before adding it, keep the scope narrow and compare it against an expressive non-mono alternative. Never apply monospace to an entire page, every label, all-caps eyebrows, buttons or generic "tech" surfaces just to make an interface feel more technical. Do not use mono for dense paragraphs or long headings when its spacing harms reading rhythm.
+
+## Weight is not decoration
+
+Use normal or medium weights for most interface text, labels, controls and headings. Use semibold only on H1 or H2 when size, spacing and measure do not establish enough hierarchy. Use a bold weight only when the existing brand or a deliberately bold visual personality makes it necessary; name that reason before applying it. Do not make H3s, CTAs, eyebrows, card titles or body copy semibold by default, and do not use bold to compensate for a crowded composition or weak hierarchy.
+
 ## Anti-slop type decisions
 
 Treat the default-font problem as a decision problem, not a ban on a specific font. Inter and other popular UI sans faces are allowed when the project already uses them or when they are deliberately paired and tuned. Do not use one neutral geometric sans for every role at default weights, sizes and spacing.
@@ -24,7 +38,7 @@ Use this reference when reviewing or changing type. First inspect the site's exi
 
 ## Adapt to the site's character
 
-Do not flatten a distinctive design into a generic type system. Some products intentionally use very large, heavy or strongly bold typography. Keep that character when it supports the brand and remains readable.
+Do not flatten a distinctive design into a generic type system. Some products intentionally use very large, heavy or strongly bold typography. Keep that character only when it is established by the brand or explicitly requested, and ensure it remains readable.
 
 Change an existing type style when it causes a concrete problem, such as:
 
@@ -86,7 +100,7 @@ Do not enlarge an eyebrow to `20px` just because the element is an `h4`. Use the
 - Use optical size and variable font axes only when the loaded font supports them. Verify that the chosen weight exists; do not simulate a heavy weight that damages counters and spacing.
 
 - Use weight to clarify hierarchy, not to make every label feel important.
-- Keep body text at a comfortable reading weight. Reserve the heaviest weight for headings, key metrics or deliberate brand expression.
+- Keep body text at a comfortable reading weight. Use normal or medium for headings below H2, key metrics and controls by default. Reserve semibold for H1/H2 hierarchy and bold or heavier weights for deliberate brand expression only.
 - Use tighter line-height for large headings and more generous line-height for paragraphs.
 - Keep long-form text near `45–75` characters per line where possible.
 - Avoid all-caps for long strings. If uppercase is required, increase tracking slightly and keep the text short.
@@ -104,7 +118,7 @@ Do not enlarge an eyebrow to `20px` just because the element is an `h4`. Use the
 
 .heading-xl {
   font-size: var(--type-h1-size);
-  font-weight: 700;
+  font-weight: 600;
   line-height: var(--type-heading-leading);
   letter-spacing: -0.02em;
 }
@@ -135,7 +149,7 @@ Test headings with realistic content, including long words, translated strings a
 If the project uses Tailwind, inspect `tailwind.config.*`, `@theme`, CSS variables and existing utility patterns before adding classes. Reuse the project's named tokens when they exist.
 
 ```html
-<h1 class="text-[40px] font-bold leading-[1.1] tracking-[-0.02em]">
+<h1 class="text-[40px] font-semibold leading-[1.1] tracking-[-0.02em]">
   Page title
 </h1>
 <p class="text-base leading-6 text-[var(--text-secondary)]">
@@ -167,7 +181,7 @@ Do not add a new Tailwind scale when the project already has a functioning one. 
 Good. The hierarchy is visible, the scale is coherent and the body copy remains readable.
 
 ```html
-<h1 class="text-[40px] font-bold leading-tight">Team settings</h1>
+<h1 class="text-[40px] font-semibold leading-tight">Team settings</h1>
 <h2 class="mt-8 text-[24px] font-semibold leading-tight">Members</h2>
 <p class="mt-2 max-w-prose text-base leading-6">
   Manage access and roles for everyone on your team.

@@ -14,6 +14,8 @@ Use this skill when reviewing or improving any existing website, page, section, 
 - accessibility and keyboard interaction
 - visual composition and restrained polish
 - purposeful scroll-based section choreography
+- restrained, purposeful typography choices
+- minimal compositions with clear focal hierarchy
 
 The skill is intended for improving an existing interface. It does not replace the project's established product intent, component patterns or design system.
 
@@ -44,6 +46,7 @@ npx skills add jaysinghchauhanexe/skills --skill improve-ui
 - [`badge.md`](badge.md) — status, category and count badges
 - [`severity.md`](severity.md) — review severity, confidence and verdict reporting
 - [`section-motion.md`](section-motion.md) — scroll-linked choreography for sections with multiple explanations
+- [`test-cases.md`](test-cases.md) — repeatable visual scenarios for evaluating rendered output
 
 ## Operating rules
 
@@ -55,6 +58,10 @@ For the exact workflow, prohibitions and finish gate, use [`SKILL.md`](SKILL.md)
 - Do give the page a deliberate visual point of view with expressive type, a surface system, a product-specific motif and a composed focal area.
 - Do use bento/editorial composition, layered depth, oversized type, image-led sections, interactive previews and purposeful microinteractions when they fit the product.
 - Do define motion as a trigger, property, duration, easing curve and result; provide a reduced-motion path.
+- Do keep monospace opt-in and narrowly scoped; use it only for genuine code-like content or a clearly demonstrated personality role.
+- Do keep compositions minimal and remove elements that do not explain, support, orient, prove or provide necessary feedback.
+- Do use normal or medium for most text; use semibold only for H1/H2 when needed, and bold only for an intentionally bold brand personality.
+- Do use [test-cases.md](test-cases.md) to exercise the skill against repeatable visual scenarios and compare rendered results.
 - Do use scroll-based motion when it clarifies sequence, pairing, progression or unfolding; for dense explanatory sections, make the reading order explicit and keep a useful resting state.
 - Do research typography and gradients as systems: assign type roles, balance headings, give gradients a material or spatial job, and define mobile fallbacks.
 - Do choose typography deliberately: pair a characterful headline face with a quiet body/UI face or use one family with a demonstrated range; define the scale, weights and spacing.
@@ -72,6 +79,8 @@ For the exact workflow, prohibitions and finish gate, use [`SKILL.md`](SKILL.md)
 - Do not stack trends, add motion without a trigger, or copy a reference site's identity.
 - Do not use scroll-jacking, long blank pinning, hidden essential copy, or effects that fail on reverse scroll, touch, keyboard navigation or reduced motion.
 - Do not use smooth blue/purple/pink blur gradients, gradient text, generic heavy sans typography or device mockups by default.
+- Do not use monospace across the interface as a shortcut for technicality, modernity or personality.
+- Do not use extra objects, labels, decorative treatments or bold text to fill space or compensate for weak hierarchy.
 - Do not use a generic left-copy/right-visual hero, a focal asset trapped in a glowing rounded panel, or a CTA with no nearby site-specific proof when proof exists.
 - Do not use high-contrast borders on every card, tile or section, or force every page into a narrow 1120px container.
 - Do not add visual treatments without a clear task, state, relationship or content role.
