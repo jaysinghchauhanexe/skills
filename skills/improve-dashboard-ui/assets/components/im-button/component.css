@@ -2,7 +2,7 @@
   im-button — the dashboard button. Plain and flat: no effect fill, no glow.
   The spacing contract (the part that is easiest to get wrong):
   - flex centring owns alignment: align-items/justify-content centre, gap 8px between icon and label;
-  - inline padding is one symmetric token (18px, 14px small) — left padding equals right padding;
+  - inline padding is one symmetric token (11px 18px default, 9px 14px small) — no fixed height, so text never sits off-center;
   - line-height 1, so the label is optically centred in the fixed height;
   - icons are fixed 16px squares, display block, flex none — no margins on children, ever;
   - every button in a row uses the same size class, so heights match by construction;
@@ -11,7 +11,7 @@
 */
 .im-btn {
   display: inline-flex; align-items: center; justify-content: center; gap: var(--im-s2);
-  height: 40px; padding: 0 18px;
+  padding: 11px 18px;
   border: 1px solid transparent; border-radius: var(--im-r-control);
   font: 500 var(--im-t-body)/1 var(--im-font); letter-spacing: 0;
   white-space: nowrap; cursor: pointer; text-decoration: none;
@@ -31,12 +31,12 @@
 .im-btn--danger { background: var(--im-bad); color: #fff; }
 .im-btn--danger:hover { background: color-mix(in oklab, var(--im-bad) 88%, var(--im-ink)); }
 
-.im-btn--sm { height: 36px; padding: 0 14px; font-size: var(--im-t-small); border-radius: 10px; }
+.im-btn--sm { padding: 9px 14px; font-size: var(--im-t-small); border-radius: 10px; }
 .im-btn--sm svg { width: 15px; height: 15px; }
 
-/* icon-only: a square box, the glyph centred by flex, padding symmetric by construction */
-.im-btn--icon { width: 40px; padding: 0; }
-.im-btn--icon.im-btn--sm { width: 36px; }
+/* icon-only: symmetric padding around the 16px/15px glyph, no fixed height */
+.im-btn--icon { padding: 11px; }
+.im-btn--icon.im-btn--sm { padding: 9px; }
 
 .im-btn[disabled], .im-btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
 .im-btn:active { transform: translateY(1px) scale(0.985); }

@@ -13,6 +13,8 @@ value renders immediately.
 
 ## Area and line charts (`im-chart`)
 
+Include at least 1–2 distinct chart components (`im-chart`, `im-bars`, `im-progress`) in a dashboard design so trends, comparisons, and progress are readable at a glance.
+
 - Chart plots (`svg` / `canvas` / container) must span `width: 100%` of the card's inner content
   width — never center a narrow plot with empty horizontal space on the left and right.
 - One metric over time. Line 2.5px strong accent, round joins; fill is the accent fading
