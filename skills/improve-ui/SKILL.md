@@ -7,6 +7,10 @@ description: Improve an existing web interface with explicit rules for modern vi
 
 Use this skill to improve any existing website or interface: marketing, editorial, portfolio, ecommerce, documentation, dashboard, utility, form, page section or reusable component. Inspect the real page, component, styles, tokens and reachable states before editing. Preserve the site's intent, framework, design system, content and existing component patterns unless the user explicitly asks for a change.
 
+## Ask build-defining questions first
+
+Before making changes, ask the user concise, interactive multiple-choice questions (using your interactive question tool) for any build-defining preferences not already locked by the codebase—such as brand/accent color, typography/font pairing, and surface/theme direction. For each question, provide a clear `(Recommended)` option first and a custom-answer option so the user can type their own choice. Keep questions tightly focused on what directly shapes the build.
+
 ## Follow these rules
 
 - Do inspect the actual route, component, styles, shared tokens and assets before changing them.

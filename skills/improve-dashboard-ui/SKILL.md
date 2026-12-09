@@ -19,6 +19,10 @@ product's information architecture and facts. If the existing product system is 
 brand accent and fonts and apply the spacing, shape and hierarchy rules below to it. If there is no
 coherent system, build the default system in `assets/dashboard.css`.
 
+## Ask build-defining questions first
+
+Before building or editing, ask the user concise, interactive multiple-choice questions (using your interactive question tool) for any build-defining preferences not already locked by the codebase—such as brand/accent color, typography/font pairing, and theme/density. For each question, provide a clear `(Recommended)` option first and a custom-answer option so the user can type their own choice. Keep questions tightly focused on what directly shapes the build.
+
 ## The look: modern minimal bento
 
 The target is the soft, calm dashboard family: a slightly tinted grey-green page ground, white or
